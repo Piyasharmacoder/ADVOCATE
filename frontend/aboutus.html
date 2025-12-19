@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Advocate Rohit Khinchi</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Tailwind configuration for colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#001F3F',
+                        gold: '#D4AF37',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #FDFCF8; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .gold { color: #BFA46B; }
+        .bg-gold { background-color: #BFA46B; }
+        .text-gold { color: #BFA46B; }
+
+
+/* header  Navigation Links */
+
+        .nav-link {
+    position: relative;
+    font-size: 14px;
+    font-weight: 500;
+    color: #4b5563;
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: #BFA46B;
+}
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #BFA46B;
+    transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.mobile-link {
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    color: #1f2937;
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+/* header Navigation Links end  */
+    </style>
+</head>
+<body class="text-gray-900">
+
+   <!-- Premium Responsive Header -->
+<header class="fixed top-0 left-0 right-0 z-50">
+    <div class="bg-white/90 backdrop-blur-xl border-b border-gray-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between">
+
+                <!-- Brand -->
+                <div class="flex items-center gap-3">
+                    <div
+                        class="w-11 h-11 rounded-full
+                               bg-gradient-to-br from-gray-900 to-gray-700
+                               flex items-center justify-center
+                               shadow-md">
+                        <span class="text-white text-xl font-bold">R</span>
+                    </div>
+                    <div class="leading-tight">
+                        <p class="text-lg sm:text-xl font-bold text-gray-900">
+                            Advocate Rohit Khinchi
+                        </p>
+                        <p class="hidden sm:block text-xs tracking-wide text-gray-500 uppercase">
+                            Legal Consultant
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-10">
+                    <a href="#" class="nav-link">Home</a>
+                    <a href="#" class="nav-link">About Us</a>
+                    <a href="#" class="nav-link">Services</a>
+                    <a href="#" class="nav-link">Awards</a>
+                    <a href="#" class="nav-link">Media</a>
+                    <a href="#" class="nav-link">Contact</a>
+                </nav>
+
+                <!-- CTA + Mobile Button -->
+                <div class="flex items-center gap-4">
+                    <a
+                        href="#consultation"
+                        class="hidden md:inline-flex items-center
+                               px-6 py-2.5 rounded-full
+                               text-sm font-semibold
+                               bg-gradient-to-r from-amber-400 to-yellow-600
+                               text-gray-900
+                               shadow-md
+                               hover:shadow-lg hover:-translate-y-0.5
+                               transition">
+                        Book Consultation
+                    </a>
+
+                    <!-- Mobile Menu Button -->
+                    <button
+                        id="menuBtn"
+                        class="lg:hidden inline-flex items-center justify-center
+                               w-11 h-11 rounded-full
+                               border border-gray-300
+                               text-gray-700
+                               hover:bg-gray-100 transition">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                  d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div
+        id="mobileMenu"
+        class="lg:hidden hidden
+               bg-white/95 backdrop-blur-xl
+               border-b border-gray-200
+               shadow-lg">
+        <nav class="px-6 py-6 space-y-4">
+            <a href="#" class="mobile-link">Home</a>
+            <a href="#" class="mobile-link">About Us</a>
+            <a href="#" class="mobile-link">Services</a>
+            <a href="#" class="mobile-link">Awards & Achievements</a>
+            <a href="#" class="mobile-link">Media & Newsletter</a>
+            <a href="#" class="mobile-link">Contact</a>
+
+            <a
+                href="#consultation"
+                class="mt-4 inline-flex w-full justify-center
+                       px-6 py-3 rounded-full
+                       text-sm font-semibold
+                       bg-gradient-to-r from-amber-400 to-yellow-600
+                       text-gray-900
+                       shadow-md">
+                Book Consultation
+            </a>
+        </nav>
+    </div>
+</header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-12">
+
+        <!-- 1. Page Hero Section -->
+        <section class="bg-navy text-white py-16 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-2">About Advocate Rohit Khinchi</h1>
+            <div class="w-24 h-1 bg-gold mx-auto mb-4"></div>
+            <p class="text-xl">Dedicated Legal Excellence with Integrity and Experience</p>
+        </section>
+
+        <!-- 2. Advocate Profile Section (Updated with real advocate image) -->
+        <section class="py-12 flex flex-col md:flex-row items-center gap-8">
+            <div class="md:w-1/3">
+                <img src="https://thumbs.dreamstime.com/b/studio-smile-businessman-thinking-project-career-professional-job-justice-indian-attorney-pride-happy-mockup-space-346951188.jpg" alt="Advocate Rohit Khinchi" class="rounded-lg shadow-lg w-full">
+            </div>
+            <div class="md:w-2/3">
+                <h2 class="text-3xl font-bold mb-4">Meet Advocate Rohit Khinchi</h2>
+                <p class="text-lg leading-relaxed">
+                    With over 7 years of dedicated legal experience, Advocate Rohit Khinchi is a trusted name in the legal profession, specializing in Criminal, Matrimonial, Family, and Civil Law. Based in Rajasthan, he brings a client-focused and ethical approach to every case, ensuring personalized strategies that prioritize justice and integrity.
+                </p>
+                <p class="text-lg leading-relaxed mt-4">
+                    Committed to upholding the highest standards of professionalism, Advocate Khinchi has built a reputation for strategic case handling and unwavering dedication to his clients' needs.
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. About the Firm Section (Reversed layout: Text left, Image right) -->
+        <section class="py-12 bg-gray-100 flex flex-col md:flex-row-reverse items-center gap-8">
+            <div class="md:w-1/3">
+                <img src="https://aia-india.com/wp-content/uploads/2025/04/Law_Office_Interiors.jpg" alt="R K Khinchi & Legal Associates Office" class="rounded-lg shadow-lg w-full">
+            </div>
+            <div class="md:w-2/3">
+                <h2 class="text-3xl font-bold mb-4">R K Khinchi & Legal Associates</h2>
+                <p class="text-lg leading-relaxed">
+                    R K Khinchi & Legal Associates is a full-service law firm based in Jaipur, Rajasthan, committed to providing comprehensive legal solutions with professionalism, transparency, and client satisfaction as core values.
+                </p>
+                <h3 class="text-2xl font-semibold mt-6 mb-3">Firm Philosophy</h3>
+                <p class="text-lg leading-relaxed">
+                    The firm operates on the principle of delivering justice-oriented legal services that combine technical expertise with compassionate client engagement. Every case is handled with meticulous attention to detail and strategic planning.
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. Professional Journey & Education (Kept as is) -->
+        <section class="py-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Professional Journey & Education</h2>
+            <div class="max-w-3xl mx-auto">
+                <ul class="relative border-l-4 border-gold pl-8 space-y-8">
+                    <li class="relative">
+                        <div class="absolute -left-3 w-6 h-6 bg-gold rounded-full"></div>
+                        <h3 class="text-xl font-semibold">LL.M – Master of Laws</h3>
+                        <p class="text-lg">Advanced legal studies focusing on specialized areas of law.</p>
+                    </li>
+                    <li class="relative">
+                        <div class="absolute -left-3 w-6 h-6 bg-gold rounded-full"></div>
+                        <h3 class="text-xl font-semibold">LL.B – Bachelor of Laws</h3>
+                        <p class="text-lg">Foundational degree in legal principles and practices.</p>
+                    </li>
+                    <li class="relative">
+                        <div class="absolute -left-3 w-6 h-6 bg-gold rounded-full"></div>
+                        <h3 class="text-xl font-semibold">B.Com – Bachelor of Commerce</h3>
+                        <p class="text-lg">Business and commerce education providing a strong analytical base.</p>
+                    </li>
+                    <li class="relative">
+                        <div class="absolute -left-3 w-6 h-6 bg-gold rounded-full"></div>
+                        <h3 class="text-xl font-semibold">Courtroom Experience</h3>
+                        <p class="text-lg">Extensive hands-on experience in strategic case handling across various courts.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 5. Why Choose Us Section (Updated with more items, icons, hover effects) -->
+        <section class="py-12 bg-gray-100">
+            <h2 class="text-3xl font-bold text-center mb-8">Why Choose Us?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
+                    <i class="fas fa-gavel text-4xl text-gold mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">7+ Years of Legal Experience</h3>
+                    <p>Proven track record across multiple practice areas</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
+                    <i class="fas fa-balance-scale text-4xl text-gold mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Expert Courtroom Advocacy</h3>
+                    <p>Strong representation skills and persuasive arguments</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
+                    <i class="fas fa-comments text-4xl text-gold mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Transparent Communication</h3>
+                    <p>Clear explanation of legal processes and realistic case assessment</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
+                    <i class="fas fa-user-tie text-4xl text-gold mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Client-First Approach</h3>
+                    <p>Dedicated attention to individual client needs and concerns</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
+                    <i class="fas fa-shield-alt text-4xl text-gold mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Ethical Practice</h3>
+                    <p>Maintaining highest standards of professional integrity</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
+                    <i class="fas fa-clock text-4xl text-gold mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Quick Response Time</h3>
+                    <p>Prompt attention to urgent legal matters</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
+                    <i class="fas fa-trophy text-4xl text-gold mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">High Success Rate</h3>
+                    <p>Particularly in criminal and matrimonial matters</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
+                    <i class="fas fa-video text-4xl text-gold mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Flexible Consultation Options</h3>
+                    <p>Both in-person and online availability</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
+                    <i class="fas fa-dollar-sign text-4xl text-gold mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Affordable Fee Structure</h3>
+                    <p>Transparent and reasonable legal fees</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
+                    <i class="fas fa-briefcase text-4xl text-gold mb-4"></i>
+                    <h3 class="text-xl font-semibold mb-2">Comprehensive Services</h3>
+                    <p>From consultation to final judgment</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Our Commitment Section (Attractive cards with icons and hover) -->
+        <section class="py-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Our Commitment</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="bg-navy text-white p-6 rounded-lg shadow-md hover:shadow-xl hover:bg-gold hover:text-navy transition-all">
+                    <i class="fas fa-star text-4xl mb-4"></i>
+                    <p class="text-lg">Professional excellence in legal representation</p>
+                </div>
+                <div class="bg-navy text-white p-6 rounded-lg shadow-md hover:shadow-xl hover:bg-gold hover:text-navy transition-all">
+                    <i class="fas fa-clock text-4xl mb-4"></i>
+                    <p class="text-lg">Timely and effective resolution of legal matters</p>
+                </div>
+                <div class="bg-navy text-white p-6 rounded-lg shadow-md hover:shadow-xl hover:bg-gold hover:text-navy transition-all">
+                    <i class="fas fa-lock text-4xl mb-4"></i>
+                    <p class="text-lg">Confidentiality and trust in client relationships</p>
+                </div>
+                <div class="bg-navy text-white p-6 rounded-lg shadow-md hover:shadow-xl hover:bg-gold hover:text-navy transition-all">
+                    <i class="fas fa-book text-4xl mb-4"></i>
+                    <p class="text-lg">Continuous legal research and updated knowledge</p>
+                </div>
+                <div class="bg-navy text-white p-6 rounded-lg shadow-md hover:shadow-xl hover:bg-gold hover:text-navy transition-all">
+                    <i class="fas fa-chess text-4xl mb-4"></i>
+                    <p class="text-lg">Strategic approach to complex legal challenges</p>
+                </div>
+            </div>
+        </section>
+
+<!-- NEW: Client Testimonials Section -->
+        <section class="py-16 bg-gray-50">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Client Testimonials</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Testimonial 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all flex flex-col">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="text-lg italic flex-grow">"Advocate Rohit Khinchi handled my criminal case with exceptional professionalism and dedication. His strategic approach led to a favorable outcome. Highly recommended!"</p>
+                    <div class="mt-6 flex items-center">
+                        <img src="https://thumbs.dreamstime.com/b/young-man-professional-lawyer-counsel-give-advice-propose-decision-to-serious-indian-woman-customer-private-office-young-mixed-209733365.jpg" alt="Client - Rajesh Sharma" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-semibold">Rajesh Sharma</h4>
+                            <p class="text-sm text-gray-600">Criminal Case Client</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all flex flex-col">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="text-lg italic flex-grow">"Excellent guidance in my matrimonial dispute. Transparent, responsive, and truly client-focused. Thank you for the peaceful resolution."</p>
+                    <div class="mt-6 flex items-center">
+                        <img src="https://thumbs.dreamstime.com/b/happy-indian-female-client-consulting-male-business-professional-lawyer-financial-expert-talking-to-manager-asking-advice-job-236202860.jpg" alt="Client - Priya Mehta" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-semibold">Priya Mehta</h4>
+                            <p class="text-sm text-gray-600">Family Law Client</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition-all flex flex-col">
+                    <div class="flex mb-4">
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                        <i class="fas fa-star text-gold"></i>
+                    </div>
+                    <p class="text-lg italic flex-grow">"Professional and ethical service in my property dispute. Quick responses and clear communication throughout. Best advocate in Jaipur!"</p>
+                    <div class="mt-6 flex items-center">
+                        <img src="https://www.shutterstock.com/image-photo/happy-client-lawyer-finishing-consultation-260nw-2619940007.jpg" alt="Client - Anil Kumar" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-semibold">Anil Kumar</h4>
+                            <p class="text-sm text-gray-600">Civil Law Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- 7. Office Locations & Contact Information (Cards with icons and hover) -->
+        <section class="py-12 bg-gray-100">
+            <h2 class="text-3xl font-bold text-center mb-8">Office Locations & Contact Information</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                    <h3 class="text-2xl font-semibold mb-4 text-gold"><i class="fas fa-building mr-2"></i>Primary Office</h3>
+                    <p class="text-lg">R K Khinchi & Legal Associates<br>
+                    2nd Floor, Muskan Residency<br>
+                    Opposite HDFC Bank, Chitrakoot Scheme<br>
+                    Chitrakoot Road, Vaishali Nagar<br>
+                    Jaipur – 302021, Rajasthan</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                    <h3 class="text-2xl font-semibold mb-4 text-gold"><i class="fas fa-building mr-2"></i>Branch Office</h3>
+                    <p class="text-lg">R K Khinchi & Legal Associates<br>
+                    Office No. 3, Kalwar Road<br>
+                    In front of Kardhani Police Station<br>
+                    Jhotwara, Jaipur<br>
+                    Rajasthan – 302012</p>
+                </div>
+            </div>
+            <div class="mt-8 text-center">
+                <p class="text-lg mb-4"><i class="fas fa-phone text-gold mr-2"></i><strong>Mobile:</strong> +91 88244 50020</p>
+                <p class="text-lg mb-4"><i class="fas fa-envelope text-gold mr-2"></i><strong>Email:</strong> advocate.rohit3087@gmail.com</p>
+                <p class="text-lg mb-4"><i class="fas fa-clock text-gold mr-2"></i><strong>Working Hours:</strong> 7:00 AM to 10:00 PM (Flexible hours available for urgent matters)</p>
+                <h3 class="text-2xl font-semibold mt-8 mb-4">Consultation Modes</h3>
+                <div class="flex justify-center gap-8">
+                    <p><i class="fas fa-user text-gold text-2xl"></i><br>In-Person</p>
+                    <p><i class="fas fa-video text-gold text-2xl"></i><br>Online</p>
+                    <p><i class="fas fa-exclamation-triangle text-gold text-2xl"></i><br>Emergency</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Client Engagement Process Section (With illustrative image) -->
+        <section class="py-12">
+            <h2 class="text-3xl font-bold text-center mb-8">Client Engagement Process</h2>
+            <div class="max-w-4xl mx-auto mb-12">
+                <img src="https://images.bannerbear.com/direct/4mGpW3zwpg0ZK0AxQw/requests/000/094/662/862/P523LdrvK61pBW29z7nypx4jW/7dd4db0bdc4df49b2ef319c6fdf1decde1aad1c3.jpg" alt="Legal Consultation Process Steps" class="rounded-lg shadow-lg w-full">
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-semibold text-gold mb-3">Step 1: Initial Consultation</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-lg">
+                        <li>Understanding client's legal issue</li>
+                        <li>Preliminary case assessment</li>
+                        <li>Explanation of legal options available</li>
+                        <li>Discussion of expected timeline</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-semibold text-gold mb-3">Step 2: Case Evaluation</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-lg">
+                        <li>Detailed document review</li>
+                        <li>Legal research on relevant laws</li>
+                        <li>Risk assessment</li>
+                        <li>Strategy formulation</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-semibold text-gold mb-3">Step 3: Fee Agreement</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-lg">
+                        <li>Transparent fee structure discussion</li>
+                        <li>Written engagement agreement</li>
+                        <li>Clear terms and conditions</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-semibold text-gold mb-3">Step 4: Legal Action</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-lg">
+                        <li>Filing of necessary documents</li>
+                        <li>Court appearances and representation</li>
+                        <li>Regular case updates to client</li>
+                        <li>Strategic negotiations when applicable</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow">
+                    <h3 class="text-xl font-semibold text-gold mb-3">Step 5: Case Resolution</h3>
+                    <ul class="list-disc pl-5 space-y-2 text-lg">
+                        <li>Final judgment/settlement</li>
+                        <li>Post-judgment assistance if needed</li>
+                        <li>Documentation of case closure</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-12">
+                <h3 class="text-2xl font-bold text-center mb-6">Success Highlights</h3>
+                <ul class="max-w-3xl mx-auto space-y-4 text-lg">
+                    <li class="flex items-start"><span class="text-gold mr-2">✔️</span>7+ Years of active legal practice</li>
+                    <li class="flex items-start"><span class="text-gold mr-2">✔️</span>Multiple Courts across Rajasthan</li>
+                    <li class="flex items-start"><span class="text-gold mr-2">✔️</span>High Success Rate in criminal bail matters</li>
+                    <li class="flex items-start"><span class="text-gold mr-2">✔️</span>Successful Resolution of complex matrimonial disputes</li>
+                    <li class="flex items-start"><span class="text-gold mr-2">✔️</span>Strong Client Base built on trust and results</li>
+                    <li class="flex items-start"><span class="text-gold mr-2">✔️</span>Effective Representation in High Court matters</li>
+                    <li class="flex items-start"><span class="text-gold mr-2">✔️</span>Positive Client Testimonials and referrals</li>
+                </ul>
+            </div>
+
+            <div class="mt-12 bg-navy text-white p-8 rounded-lg text-center">
+                <h3 class="text-2xl font-bold mb-4">Schedule Your Consultation</h3>
+                <p class="text-lg mb-4">For legal assistance or to schedule a consultation, please contact:</p>
+                <p class="text-xl font-semibold">Advocate Rohit Khinchi<br>R K Khinchi & Legal Associates<br>+91 88244 50020<br>advocate.rohit3087@gmail.com</p>
+                <p class="mt-6 text-lg">Your legal matter deserves expert attention. Contact us today for professional legal guidance.</p>
+            </div>
+
+            <div class="mt-8 bg-gray-200 p-6 rounded-lg text-center">
+                <h3 class="text-xl font-semibold mb-2">Confidentiality Notice</h3>
+                <p>All client information and consultations are strictly confidential and protected under attorney-client privilege. R K Khinchi & Legal Associates maintains the highest standards of professional confidentiality and data protection.</p>
+            </div>
+        </section>
+
+        <!-- 9. Courts of Practice (Kept from previous) -->
+        <section class="py-12 bg-gray-100">
+            <h2 class="text-3xl font-bold text-center mb-8">Courts of Practice</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-semibold">Rajasthan High Court, Jaipur</h3>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-semibold">District Courts (Jaipur, Hanumangarh, Jaisalmer)</h3>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-semibold">Session Courts</h3>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-semibold">Family Courts</h3>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-lg transition-shadow">
+                    <h3 class="text-xl font-semibold">Special Courts (SC/ST, Cyber Crime, etc.)</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. Call to Action Section -->
+        <section class="bg-navy text-white py-16 text-center">
+            <h2 class="text-3xl font-bold mb-4">Looking for reliable and professional legal guidance?</h2>
+            <div class="flex justify-center gap-4 mt-6">
+                <a href="/contact" class="bg-gold text-navy px-6 py-3 rounded-md font-semibold hover:bg-yellow-600 transition-colors">Schedule Consultation</a>
+                <a href="/contact" class="bg-white text-navy px-6 py-3 rounded-md font-semibold hover:bg-gray-200 transition-colors">Contact Now</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer (unchanged) -->
+    <footer class="bg-navy text-white py-6">
+        <div class="container mx-auto px-4 text-center">
+            <nav class="space-x-4 mb-4">
+                <a href="/privacy" class="hover:text-gold transition-colors">Privacy Policy</a>
+                <a href="/terms" class="hover:text-gold transition-colors">Terms of Service</a>
+                <a href="/contact" class="hover:text-gold transition-colors">Contact</a>
+            </nav>
+            <p>&copy; 2025 Advocate Rohit Khinchi. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
