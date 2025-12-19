@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advocate Rohit Khinchi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Cormorant+Garamond:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #FDFCF8; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .gold { color: #BFA46B; }
+        .bg-gold { background-color: #BFA46B; }
+        .text-gold { color: #BFA46B; }
+       /* Smooth Image Transitions & Ken Burns Effect */
+        .slide-container {
+            position: absolute; inset: 0; opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+            z-index: 0;
+            overflow: hidden;
+        }
+        
+        .slide-image {
+            width: 100%; height: 100%;
+            object-fit: cover;
+            transform: scale(1);
+            transition: transform 6s ease-out; /* The Zoom Effect */
+        }
+
+        .slide-container.active { opacity: 1; z-index: 1; }
+        .slide-container.active .slide-image { transform: scale(1.1); }
+
+        /* Text Reveal Animations */
+        .animate-fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        
+        .delay-100 { animation-delay: 0.2s; }
+        .delay-200 { animation-delay: 0.4s; }
+        .delay-300 { animation-delay: 0.6s; }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Gold Gradient Button Hover */
+        .btn-gold {
+            background: linear-gradient(90deg, #D4AF37 0%, #C5A028 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+            transform: translateY(-2px);
+        }
+
+.dot.active {
+    background: #BFA46B;
+    transform: scale(1.2);
+}
+
+
+
+        .count { font-family: 'Cormorant Garamond', serif; }
+    </style>
+</head>
+<body class="text-gray-900">
+
+    <!-- Fixed Header -->
+    <header class="fixed top-0 left-0 right-0 bg-white shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-gray-900 rounded-full flex items-center justify-center">
+                    <span class="text-white text-xl font-bold">R</span>
+                </div>
+                <h1 class="text-2xl font-bold text-gray-900">Advocate Rohit Khinchi</h1>
+            </div>
+            <nav class="hidden md:flex space-x-10">
+                <a href="#" class="text-gray-600 hover:text-gold transition">HOME</a>
+                <a href="#" class="text-gray-600 hover:text-gold transition">ABOUT US</a>
+                <a href="#" class="text-gray-600 hover:text-gold transition">SERVICES</a>
+                <a href="#" class="text-gray-600 hover:text-gold transition">AWARDS & ACHIEVEMENTS</a>
+                <a href="#" class="text-gray-600 hover:text-gold transition">MEDIA & NEWSLETTER</a>
+                <a href="#" class="text-gray-600 hover:text-gold transition">CONTACT</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section - Exact Match -->
+<section class="relative w-full h-[100dvh] min-h-[600px] overflow-hidden">
+        
+        <div id="slider-wrapper" class="absolute inset-0 bg-black">
+            <div class="slide-container active">
+                <img src="https://i.pinimg.com/736x/3c/15/38/3c153870342213bba938f995f3b5a7bf.jpg" 
+                     alt="Law library and legal scales representing justice" 
+                     class="slide-image">
+            </div>
+            <div class="slide-container">
+                <img src="https://i.pinimg.com/736x/8a/0c/2e/8a0c2eaf9af3b9f6635aa01ab26b9d61.jpg" 
+                     alt="Advocate Rohit Khinchi office environment" 
+                     class="slide-image">
+            </div>
+            <div class="slide-container">
+                <img src="https://i.pinimg.com/736x/da/34/5d/da345d9fa1611e473d6c8c23c7c2754a.jpg" 
+                     alt="Legal consultation session" 
+                     class="slide-image">
+            </div>
+            <div class="slide-container">
+                <img src="https://i.pinimg.com/736x/74/4d/e0/744de0a8802410298fd5a3e37f0ab4d4.jpg" 
+                     alt="Gavel and court documents" 
+                     class="slide-image">
+            </div>
+        </div>
+
+        <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent z-10"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/30 z-10"></div>
+
+        <div class="relative z-20 h-full flex flex-col justify-center px-6 md:px-16 lg:px-24 max-w-7xl mx-auto text-white">
+            
+            <div class="animate-fade-up w-fit mb-4">
+                <span class="px-3 py-1 border border-amber-500/50 rounded-full bg-amber-500/10 text-amber-400 text-xs md:text-sm font-semibold tracking-wider uppercase backdrop-blur-sm">
+                    Top Rated Legal Counsel
+                </span>
+            </div>
+
+            <h1 class="animate-fade-up delay-100 text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight">
+                Advocate <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-slate-300">
+                    Rohit Khinchi
+                </span>
+            </h1>
+
+            <h2 class="animate-fade-up delay-200 mt-4 text-xl md:text-2xl text-amber-400 font-medium">
+                Criminal, Matrimonial & Civil Law Expert
+            </h2>
+
+            <div class="animate-fade-up delay-200 flex items-center gap-3 mt-2 text-slate-300 text-sm md:text-base">
+                <span class="flex items-center gap-1">
+                    <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    7+ Years Experience
+                </span>
+                <span class="w-1 h-1 bg-slate-500 rounded-full"></span>
+                <span>Rajasthan High Court</span>
+            </div>
+
+            <p class="animate-fade-up delay-300 mt-6 text-base md:text-lg text-slate-300 max-w-xl leading-relaxed font-light border-l-2 border-amber-500/50 pl-4">
+                Providing strategic, result-oriented legal solutions with integrity, confidentiality, and client-first commitment. Trusted representation across District and Family Courts.
+            </p>
+
+            <div class="animate-fade-up delay-300 mt-10 flex flex-col sm:flex-row gap-4">
+                <a href="#consultation" class="btn-gold text-slate-900 px-8 py-4 rounded-md text-base md:text-lg font-bold shadow-lg text-center flex items-center justify-center gap-2 group">
+                    Book Consultation
+                    <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+                
+                <a href="#services" class="px-8 py-4 rounded-md text-base md:text-lg font-medium text-white border border-white/20 hover:bg-white/10 transition backdrop-blur-sm text-center">
+                    View Practice Areas
+                </a>
+            </div>
+
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 animate-bounce hidden md:block">
+            <svg class="w-6 h-6 text-white/50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+<!-- Slider Dots -->
+<div id="slider-dots" class="absolute bottom-6 left-1/2 -translate-x-1/2 z-30 flex gap-3">
+    <button class="dot w-3 h-3 rounded-full bg-white/40 transition"></button>
+    <button class="dot w-3 h-3 rounded-full bg-white/40 transition"></button>
+    <button class="dot w-3 h-3 rounded-full bg-white/40 transition"></button>
+    <button class="dot w-3 h-3 rounded-full bg-white/40 transition"></button>
+</div>
+
+    </section>
+
+    <!-- 24/7 Badge - Exact Position & Style -->
+    <div class="relative -mt-16 z-10 flex justify-center">
+        <div class="bg-white rounded-full shadow-2xl px-10 py-5 flex items-center space-x-4 border border-gray-100">
+            <span class="text-4xl font-bold text-gold">24/7</span>
+            <div>
+                <p class="text-sm text-gray-500">Serviço disponível para você</p>
+                <p class="font-semibold text-gray-800">a qualquer hora</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Experience Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-bold text-center text-gold mb-16">
+                Nossa ampla experiência jurídica
+            </h2>
+
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Left - Scales Image -->
+                <div class="flex justify-center">
+                    <img src="https://images.unsplash.com/photo-1589820289798-2f7d8c8b6e8b?w=800&q=80" 
+                         alt="Balança da Justiça" class="w-96 h-96 object-contain drop-shadow-2xl">
+                </div>
+
+                <!-- Right - Text + Stats -->
+                <div>
+                    <p class="text-lg text-gray-700 leading-relaxed mb-10">
+                        Com décadas de atuação, oferecemos soluções jurídicas completas em diversas áreas do direito, sempre com ética, transparência e foco no resultado.
+                    </p>
+
+                    <div class="grid grid-cols-3 gap-8 text-center mb-12">
+                        <div>
+                            <div class="text-6xl font-bold text-gold count" data-target="200">+200</div>
+                            <p class="text-gray-600 mt-2">Casos resolvidos</p>
+                        </div>
+                        <div>
+                            <div class="text-6xl font-bold text-gold count" data-target="65">65%</div>
+                            <p class="text-gray-600 mt-2">Taxa de sucesso</p>
+                        </div>
+                        <div>
+                            <div class="text-6xl font-bold text-gold count" data-target="90">90%</div>
+                            <p class="text-gray-600 mt-2">Satisfação dos clientes</p>
+                        </div>
+                    </div>
+
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80" 
+                         alt="Equipe jurídica" class="w-full rounded-xl shadow-xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Professional Journey – Premium Timeline -->
+<section class="py-24 bg-white relative overflow-hidden">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-20">
+      <h3 class="text-3xl md:text-4xl font-bold text-gold mb-4">
+        Professional Journey
+      </h3>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        A progressive journey marked by courtroom excellence, professional growth,
+        and unwavering commitment to justice.
+      </p>
+    </div>
+
+    <!-- Timeline -->
+    <div class="relative">
+
+      <!-- Vertical Line -->
+      <div class="absolute left-4 md:left-1/2 top-0 h-full w-px bg-gold/30"></div>
+
+      <!-- Timeline Item -->
+      <div class="relative flex flex-col md:flex-row items-start md:items-center mb-16 group">
+        <!-- Icon -->
+        <div
+          class="relative z-10
+                 w-10 h-10 rounded-full
+                 bg-[#BFA46B]
+                 flex items-center justify-center
+                 text-white font-bold
+                 shadow-lg
+                 transition-transform duration-500
+                 group-hover:scale-110
+                 md:ml-[-20px]">
+          ⚖
+        </div>
+
+        <!-- Content -->
+        <div
+          class="mt-6 md:mt-0 md:ml-12
+                 p-6 rounded-2xl
+                 bg-gray-50
+                 border border-gray-200
+                 shadow-sm
+                 transition-all duration-500
+                 group-hover:shadow-xl group-hover:-translate-y-1
+                 max-w-xl">
+          <span class="text-sm font-semibold text-gold tracking-wide">
+            2018
+          </span>
+          <h4 class="text-lg font-semibold text-gray-900 mt-1">
+            Started Legal Practice
+          </h4>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Began independent legal practice with a strong focus on criminal
+            litigation and courtroom advocacy.
+          </p>
+        </div>
+      </div>
+
+      <!-- Timeline Item -->
+      <div class="relative flex flex-col md:flex-row-reverse items-start md:items-center mb-16 group">
+        <!-- Icon -->
+        <div
+          class="relative z-10
+                 w-10 h-10 rounded-full
+                 bg-[#BFA46B]
+                 flex items-center justify-center
+                 text-white font-bold
+                 shadow-lg
+                 transition-transform duration-500
+                 group-hover:scale-110
+                 md:mr-[-20px]">
+          📚
+        </div>
+
+        <!-- Content -->
+        <div
+          class="mt-6 md:mt-0 md:mr-12
+                 p-6 rounded-2xl
+                 bg-gray-50
+                 border border-gray-200
+                 shadow-sm
+                 transition-all duration-500
+                 group-hover:shadow-xl group-hover:-translate-y-1
+                 max-w-xl text-left md:text-right">
+          <span class="text-sm font-semibold text-gold tracking-wide">
+            2021
+          </span>
+          <h4 class="text-lg font-semibold text-gray-900 mt-1">
+            Practice Expansion
+          </h4>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Expanded professional practice to include matrimonial and civil
+            matters, serving a wider client base.
+          </p>
+        </div>
+      </div>
+
+      <!-- Timeline Item -->
+      <div class="relative flex flex-col md:flex-row items-start md:items-center group">
+        <!-- Icon -->
+        <div
+          class="relative z-10
+                 w-10 h-10 rounded-full
+                 bg-[#BFA46B]
+                 flex items-center justify-center
+                 text-white font-bold
+                 shadow-lg
+                 transition-transform duration-500
+                 group-hover:scale-110
+                 md:ml-[-20px]">
+          🏆
+        </div>
+
+        <!-- Content -->
+        <div
+          class="mt-6 md:mt-0 md:ml-12
+                 p-6 rounded-2xl
+                 bg-gray-50
+                 border border-gray-200
+                 shadow-sm
+                 transition-all duration-500
+                 group-hover:shadow-xl group-hover:-translate-y-1
+                 max-w-xl">
+          <span class="text-sm font-semibold text-gold tracking-wide">
+            2025
+          </span>
+          <h4 class="text-lg font-semibold text-gray-900 mt-1">
+            7+ Years of Courtroom Excellence
+          </h4>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Recognized for consistent results, ethical advocacy, and trusted
+            representation across multiple courts.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-lg">&copy; 2025 ADVMARC. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+document.addEventListener('DOMContentLoaded', () => {
+    const slides = document.querySelectorAll('.slide-container');
+    const dots = document.querySelectorAll('.dot');
+    let current = 0;
+    let startX = 0;
+    let interval;
+
+    const total = slides.length;
+
+    function showSlide(index) {
+        slides.forEach((slide, i) => {
+            slide.classList.toggle('active', i === index);
+            dots[i].classList.toggle('active', i === index);
+        });
+        current = index;
+    }
+
+    function nextSlide() {
+        showSlide((current + 1) % total);
+    }
+
+    function prevSlide() {
+        showSlide((current - 1 + total) % total);
+    }
+
+    function startAutoSlide() {
+        interval = setInterval(nextSlide, 6000);
+    }
+
+    function resetAutoSlide() {
+        clearInterval(interval);
+        startAutoSlide();
+    }
+
+    // Dots click
+    dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+            showSlide(index);
+            resetAutoSlide();
+        });
+    });
+
+    // Swipe support (mobile)
+    const slider = document.getElementById('slider-wrapper');
+
+    slider.addEventListener('touchstart', e => {
+        startX = e.touches[0].clientX;
+    });
+
+    slider.addEventListener('touchend', e => {
+        const endX = e.changedTouches[0].clientX;
+        const diff = startX - endX;
+
+        if (diff > 50) nextSlide();
+        if (diff < -50) prevSlide();
+
+        resetAutoSlide();
+    });
+
+    // Init
+    showSlide(0);
+    startAutoSlide();
+});
+
+        // Counter Animation
+        const counters = document.querySelectorAll('.count');
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.getAttribute('data-target'));
+                        let count = 0;
+                        const increment = target / 80;
+                        const timer = setInterval(() => {
+                            count += increment;
+                            if (count >= target) {
+                                clearInterval(timer);
+                                count = target;
+                            }
+                            counter.textContent = count < 200 ? Math.floor(count) + (target === 200 ? '+' : '%') : '+' + target;
+                        }, 30);
+                    });
+                    counterObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.7 });
+
+        counterObserver.observe(document.querySelector('.grid-cols-3'));
+    </script>
+</body>
+</html>
