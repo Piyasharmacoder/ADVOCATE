@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media & Public Presence | Advocate Rohit</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .bg-navy { background-color: #002147; }
+        .text-gold { color: #C5A059; }
+        .border-gold { border-color: #C5A059; }
+        .bg-gold { background-color: #C5A059; }
+        .hover-gold:hover { color: #C5A059; transition: 0.3s ease; }
+
+        nav-link {
+            position: relative;
+            font-size: 14px;
+            font-weight: 500;
+            color: #4b5563;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #BFA46B;
+            transform: translateY(-3px);
+        }
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background: #BFA46B;
+            transition: width 0.4s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Mobile Links */
+        .mobile-link {
+            display: block;
+            font-size: 16px;
+            font-weight: 500;
+            color: #1f2937;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+            transition: color 0.3s ease, padding-left 0.3s ease;
+        }
+        .mobile-link:hover {
+            color: #BFA46B;
+            padding-left: 8px;
+        }
+
+        /* Button Hover */
+        .cta-btn {
+           transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-btn:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 20px 30px -10px rgba(191, 164, 107, 0.4);
+        }
+
+        /* Scroll Progress Bar */
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: var(--gold);
+            z-index: 100;
+            width: 0%;
+        }
+
+    </style>
+</head>
+
+<body class="text-slate-900">
+<div id="scroll-progress"></div>
+<!-- Header  -->
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 hover:shadow-xl">
+    <div class="bg-white/95 backdrop-blur-2xl border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between">
+                <div class="flex items-center gap-4 cursor-pointer">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-br from-gray-900 to-gray-700 flex items-center justify-center shadow-lg logo-circle transition-all">
+                        <span class="text-white text-2xl font-bold">R</span>
+                    </div>
+                    <div class="leading-tight">
+                        <p class="text-xl sm:text-2xl font-bold text-gray-900">Advocate Rohit Khinchi</p>
+                        <p class="hidden sm:block text-sm tracking-wide text-gray-500 uppercase">Premium Legal Consultant</p>
+                    </div>
+                </div>
+                <nav class="hidden lg:flex items-center gap-12">
+                    <a href="/frontend/indexMain.html" class="nav-link">Home</a>
+                    <a href="/frontend/aboutus.html" class="nav-link">About</a>
+                    <a href="/frontend/service.html" class="nav-link">Services</a>
+                    <a href="/frontend/awardAchivement.html" class="nav-link">Awards</a>
+                    <a href="/frontend/mediaNews.html" class="nav-link">Media</a>
+                    <a href="/frontend/contact.html" class="nav-link">Contact</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <a href="#consultation" class="hidden md:inline-flex items-center px-7 py-3 rounded-full text-sm font-bold bg-gradient-to-r from-amber-500 to-yellow-600 text-gray-900 shadow-lg cta-btn">
+                        Book Consultation
+                    </a>
+                    <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center w-12 h-12 rounded-full border-2 border-gray-300 text-gray-700 hover:bg-gold hover:text-white hover:border-gold transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="mobileMenu" class="lg:hidden hidden bg-white/98 backdrop-blur-2xl border-b border-gray-200 shadow-2xl">
+        <nav class="px-8 py-8 space-y-2">
+            <a href="/frontend/indexMain.html" class="mobile-link">Home</a>
+            <a href="/frontend/aboutus.html" class="mobile-link">About Us</a>
+            <a href="/frontend/service.html" class="mobile-link">Services</a>
+            <a href="/frontend/awardAchivement.html" class="mobile-link">Awards & Achievements</a>
+            <a href="/frontend/mediaNews.html" class="mobile-link">Media & Newsletter</a>
+            <a href="/frontend/contact.html" class="mobile-link">Contact</a>
+            <a href="#consultation" class="mt-6 inline-flex w-full justify-center px-7 py-4 rounded-full text-base font-bold bg-gradient-to-r from-amber-500 to-yellow-600 text-gray-900 shadow-lg cta-btn">
+                Book Consultation
+            </a>
+        </nav>
+    </div>
+</header>
+
+    <section class="relative h-[60vh] flex items-center justify-center bg-navy overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80')] bg-cover bg-center"></div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-4xl md:text-6xl text-white mb-4">Media Presence & <span class="text-gold">Recognition</span></h1>
+            <p class="text-slate-300 max-w-2xl mx-auto text-lg font-light leading-relaxed">
+                7+ years of courtroom excellence and public legal engagement. Bridging the gap between complex litigation and public understanding.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="flex items-center mb-12 space-x-4">
+            <div class="h-px w-12 bg-gold"></div>
+            <h2 class="text-3xl text-navy">News & Press Mentions</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white border-t-4 border-gold p-8 shadow-sm hover:shadow-xl transition-shadow group">
+                <p class="text-gold text-xs font-bold uppercase tracking-widest mb-3">LiveLaw • Oct 2025</p>
+                <h3 class="text-xl mb-4 leading-tight group-hover:text-gold transition-colors">Constitutional Validity of New Digital Privacy Norms</h3>
+                <p class="text-slate-600 text-sm mb-6 leading-relaxed">Advocate Rohit provides an in-depth analysis of the impact on individual data rights...</p>
+                <a href="#" class="text-navy font-semibold flex items-center text-sm border-b border-navy w-max pb-1">Read Article <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i></a>
+            </div>
+            <div class="bg-white border-t-4 border-gold p-8 shadow-sm hover:shadow-xl transition-shadow group">
+                <p class="text-gold text-xs font-bold uppercase tracking-widest mb-3">The Hindu • Aug 2025</p>
+                <h3 class="text-xl mb-4 leading-tight group-hover:text-gold transition-colors">Landmark Verdict in Corporate Compliance Case</h3>
+                <p class="text-slate-600 text-sm mb-6 leading-relaxed">Rohit's defense strategy leads to a precedent-setting judgment for SMEs in the region...</p>
+                <a href="#" class="text-navy font-semibold flex items-center text-sm border-b border-navy w-max pb-1">Read Article <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i></a>
+            </div>
+            <div class="bg-white border-t-4 border-gold p-8 shadow-sm hover:shadow-xl transition-shadow group">
+                <p class="text-gold text-xs font-bold uppercase tracking-widest mb-3">Bar & Bench • June 2025</p>
+                <h3 class="text-xl mb-4 leading-tight group-hover:text-gold transition-colors">The Future of Intellectual Property in AI</h3>
+                <p class="text-slate-600 text-sm mb-6 leading-relaxed">Expert insights on the intersection of machine learning and authorship laws...</p>
+                <a href="#" class="text-navy font-semibold flex items-center text-sm border-b border-navy w-max pb-1">Read Article <i data-lucide="arrow-right" class="ml-2 w-4 h-4"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-navy py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl text-gold mb-12 text-center italic">Courtroom & Professional Gallery</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="h-64 bg-slate-800 grayscale hover:grayscale-0 transition duration-500 border border-slate-700 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80" class="object-cover w-full h-full">
+                </div>
+                <div class="h-64 bg-slate-800 grayscale hover:grayscale-0 transition duration-500 border border-slate-700 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1555373026-645065406001?auto=format&fit=crop&q=80" class="object-cover w-full h-full">
+                </div>
+                <div class="h-64 bg-slate-800 grayscale hover:grayscale-0 transition duration-500 border border-slate-700 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80" class="object-cover w-full h-full">
+                </div>
+                <div class="h-64 bg-slate-800 grayscale hover:grayscale-0 transition duration-500 border border-slate-700 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1521791055366-0d553872125f?auto=format&fit=crop&q=80" class="object-cover w-full h-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 max-w-4xl mx-auto text-center">
+        <i data-lucide="award" class="w-12 h-12 text-gold mx-auto mb-6"></i>
+        <h2 class="text-3xl text-navy mb-6">For Media & Speaking Engagements</h2>
+        <p class="text-slate-600 mb-10 text-lg leading-relaxed">
+            Advocate Rohit is available for expert commentary on national legal issues, keynote addresses, and panel discussions.
+        </p>
+        <div class="flex flex-col md:flex-row justify-center gap-4">
+            <a href="mailto:media@advrohit.com" class="bg-navy text-white px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-sm hover:bg-slate-800 transition">Email Press Inquiry</a>
+            <a href="#" class="border-2 border-gold text-navy px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-sm hover:bg-gold hover:text-white transition">Download Media Kit</a>
+        </div>
+    </section>
+
+
+
+    <section class="py-20 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+        <h2 class="text-3xl text-navy mb-4">Seminars & Legal Workshops</h2>
+        <div class="flex justify-center space-x-4 mb-10" id="filter-container">
+            <button class="filter-btn active px-6 py-2 border border-navy bg-navy text-white text-sm font-bold uppercase tracking-widest transition" onclick="filterEvents('all', this)">All Years</button>
+            <button class="filter-btn px-6 py-2 border border-navy text-navy text-sm font-bold uppercase tracking-widest hover:bg-navy hover:text-white transition" onclick="filterEvents('2025', this)">2025</button>
+            <button class="filter-btn px-6 py-2 border border-navy text-navy text-sm font-bold uppercase tracking-widest hover:bg-navy hover:text-white transition" onclick="filterEvents('2024', this)">2024</button>
+        </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8" id="events-grid">
+        <div class="event-card bg-white p-6 shadow-sm border-l-4 border-gold flex items-start space-x-4" data-year="2025">
+            <div class="bg-slate-100 p-3 rounded">
+                <i data-lucide="mic-2" class="text-gold"></i>
+            </div>
+            <div>
+                <span class="text-xs font-bold text-gold uppercase tracking-tighter">January 2025 • New Delhi</span>
+                <h3 class="text-xl font-bold text-navy mt-1">National Legal Summit</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">Keynote Speaker on "The Ethics of AI in Judicial Decision Making."</p>
+            </div>
+        </div>
+
+        <div class="event-card bg-white p-6 shadow-sm border-l-4 border-gold flex items-start space-x-4" data-year="2024">
+            <div class="bg-slate-100 p-3 rounded">
+                <i data-lucide="users" class="text-gold"></i>
+            </div>
+            <div>
+                <span class="text-xs font-bold text-gold uppercase tracking-tighter">September 2024 • Mumbai</span>
+                <h3 class="text-xl font-bold text-navy mt-1">Corporate Counsel Forum</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">Panelist discussing the "Cross-border Mergers and Regulatory Compliance."</p>
+            </div>
+        </div>
+
+        <div class="event-card bg-white p-6 shadow-sm border-l-4 border-gold flex items-start space-x-4" data-year="2025">
+            <div class="bg-slate-100 p-3 rounded">
+                <i data-lucide="graduation-cap" class="text-gold"></i>
+            </div>
+            <div>
+                <span class="text-xs font-bold text-gold uppercase tracking-tighter">March 2025 • Virtual</span>
+                <h3 class="text-xl font-bold text-navy mt-1">Law Faculty Guest Lecture</h3>
+                <p class="text-slate-600 text-sm mt-2 leading-relaxed">Special session for LLM students on Advanced Tort Litigation.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+      <!-- Footer -->
+<footer class="bg-slate-950 text-gray-300 py-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+            
+            <div class="space-y-4">
+                <h2 class="text-white text-xl font-bold tracking-tight uppercase">Advocate Rohit Khinchi<span class="text-blue-500">.</span></h2>
+                <p class="text-sm leading-relaxed">
+                    Providing world-class legal excellence and strategic advocacy. We protect your interests with integrity and precision.
+                </p>
+                <div class="flex space-x-4 pt-2">
+                    <a href="linkedin.com/in/advocate-rohit-khinchi-459395242" class="hover:text-white transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Practice Areas</h3>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Corporate Law</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Intellectual Property</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Civil Litigation</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Real Estate Law</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Navigation</h3>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Home</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">About Us</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Services</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Media & Newsletter</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Office</h3>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-start">
+                        <span class="mr-3 text-blue-500 underline"><i class="fas fa-map-marker-alt"></i></span>
+                         A-151, near Kardhani Police Station,<br>Kardhani Govindpura, Govindpura, Jhotwara,<br>Jaipur, Rajasthan 302044
+                    </li>
+                    <li class="flex items-center">
+                        <span class="mr-3 text-blue-500"><i class="fas fa-phone-alt"></i></span>
+                        +91 88244 50020
+                    </li>
+                    <li class="flex items-center">
+                        <span class="mr-3 text-blue-500"><i class="fas fa-envelope"></i></span>
+                        advocate.rohit3087@gmail.com
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-xs text-gray-500">
+                &copy; 2025 ADVMARC Law Firm. All rights reserved.
+            </p>
+            <div class="flex space-x-6 text-xs text-gray-500">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                <a href="#" class="hover:text-white transition-colors">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+ <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+       
+    function filterEvents(year, btn) {
+        // 1. Manage Button Active States
+        const buttons = document.querySelectorAll('.filter-btn');
+        buttons.forEach(b => {
+            b.classList.remove('bg-navy', 'text-white');
+            b.classList.add('text-navy');
+        });
+        btn.classList.add('bg-navy', 'text-white');
+        btn.classList.remove('text-navy');
+
+        // 2. Filter Cards
+        const cards = document.querySelectorAll('.event-card');
+        cards.forEach(card => {
+            if (year === 'all' || card.getAttribute('data-year') === year) {
+                card.style.display = 'flex';
+                card.style.opacity = '0';
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transition = 'opacity 0.4s ease';
+                }, 10);
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+
+    </script>
+</body>
+</html>

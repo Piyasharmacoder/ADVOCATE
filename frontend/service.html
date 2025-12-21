@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Legal Services - Advocate Rohit Khinchi</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Tailwind configuration for colors -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#001F3F',
+                        gold: '#D4AF37',
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Cormorant+Garamond:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #FDFCF8; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .gold { color: #BFA46B; }
+        .bg-gold { background-color: #BFA46B; }
+        .text-gold { color: #BFA46B; }
+
+        /* Header Navigation Links */
+        .nav-link {
+            position: relative;
+            font-size: 14px;
+            font-weight: 500;
+            color: #4b5563;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #BFA46B;
+            transform: translateY(-3px);
+        }
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background: #BFA46B;
+            transition: width 0.4s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Mobile Links */
+        .mobile-link {
+            display: block;
+            font-size: 16px;
+            font-weight: 500;
+            color: #1f2937;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+            transition: color 0.3s ease, padding-left 0.3s ease;
+        }
+        .mobile-link:hover {
+            color: #BFA46B;
+            padding-left: 8px;
+        }
+
+        /* Button Hover */
+        .cta-btn {
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-btn:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 20px 30px -10px rgba(191, 164, 107, 0.4);
+        }
+
+        /* Services Page Enhanced Styles */
+        main {
+            padding-top: 50px; /* For fixed header */
+        }
+        .service-hero {
+            background: linear-gradient(to bottom, #f8f5f0, #FDFCF8);
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+        .service-hero h1 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            color: #1f2937;
+        }
+        .service-hero p {
+            font-size: 1.1rem;
+            color: #4b5563;
+            max-width: 800px;
+            margin: 1rem auto;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 3rem auto;
+            padding: 0 1rem;
+        }
+        @media (min-width: 640px) {
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (min-width: 1024px) {
+            .service-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .service-hero {
+                padding: 7rem 0;
+            }
+            .service-hero h1 {
+                font-size: 3.8rem;
+            }
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: all 0.4s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        }
+        .service-image {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .service-card:hover .service-image {
+            transform: scale(1.12);
+        }
+        .service-content {
+            padding: 2rem;
+            text-align: center;
+        }
+        .service-icon {
+            font-size: 3.2rem;
+            color: #BFA46B;
+            margin-bottom: 1.2rem;
+            transition: all 0.4s ease;
+        }
+        .service-card:hover .service-icon {
+            animation: jump 0.8s ease-in-out;
+            color: #a08040;
+        }
+        @keyframes jump {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-18px); }
+        }
+        .service-title {
+            font-size: 1.75rem;
+            color: #1f2937;
+            margin-bottom: 1rem;
+        }
+        .service-desc {
+            color: #555;
+            margin-bottom: 1.5rem;
+            line-height: 1.7;
+            font-size: 1rem;
+        }
+        .service-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            margin-top: 1rem;
+        }
+        .service-list li {
+            margin-bottom: 0.9rem;
+            color: #444;
+            position: relative;
+            padding-left: 1.8rem;
+            font-size: 1rem;
+        }
+        .service-list li::before {
+            content: "•";
+            color: #BFA46B;
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            font-size: 1.2rem;
+        }
+        .service-list ul {
+            margin-top: 0.6rem;
+            padding-left: 1.8rem;
+            list-style: disc;
+        }
+        .service-list ul li {
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+            color: #555;
+        }
+
+        /* Courts Section */
+        .courts-section {
+            background: #f8f5f0;
+            padding: 4rem 1rem;
+            text-align: center;
+        }
+        .courts-section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+            color: #1f2937;
+        }
+        .courts-table {
+            max-width: 1000px;
+            margin: 2rem auto;
+            border-collapse: separate;
+            border-spacing: 0;
+            width: 100%;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+        }
+        .courts-table th, .courts-table td {
+            padding: 1.2rem;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        .courts-table th {
+            background: #BFA46B;
+            color: white;
+            font-weight: 600;
+        }
+        .courts-table tr:last-child td {
+            border-bottom: none;
+        }
+        @media (max-width: 640px) {
+            .courts-table, .courts-table thead, .courts-table tbody, .courts-table th, .courts-table td, .courts-table tr {
+                display: block;
+            }
+            .courts-table thead tr {
+                position: absolute;
+                top: -9999px;
+                left: -9999px;
+            }
+            .courts-table tr {
+                border: 1px solid #ddd;
+                border-radius: 12px;
+                margin-bottom: 1.5rem;
+                overflow: hidden;
+                box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+            }
+            .courts-table td {
+                border: none;
+                position: relative;
+                padding-left: 50%;
+                text-align: right;
+                padding-top: 1rem;
+                padding-bottom: 1rem;
+            }
+            .courts-table td:before {
+                content: attr(data-label);
+                position: absolute;
+                left: 1rem;
+                width: 45%;
+                font-weight: 600;
+                text-align: left;
+                color: #BFA46B;
+            }
+        }
+
+        /* CTA Section - Need Immediate Legal Assistance */
+        .cta-section {
+            padding: 5rem 1rem;
+            background: linear-gradient(to bottom, #FDFCF8, #f8f5f0);
+            text-align: center;
+        }
+        .cta-section h2 {
+            font-size: 2.5rem;
+            color: #1f2937;
+            margin-bottom: 1.5rem;
+        }
+        .cta-section p {
+            font-size: 1.15rem;
+            color: #4b5563;
+            max-width: 800px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.7;
+        }
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            align-items: center;
+        }
+        @media (min-width: 640px) {
+            .cta-buttons {
+                flex-direction: row;
+                justify-content: center;
+            }
+            .cta-section h2 {
+                font-size: 3.2rem;
+            }
+        }
+        .btn-primary {
+            background: #1f2937;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .btn-primary:hover {
+            background: #111827;
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        .btn-secondary {
+            background: #BFA46B;
+            color: #1f2937;
+            padding: 1rem 2rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(191,164,107,0.2);
+        }
+        .btn-secondary:hover {
+            background: #a08040;
+            color: white;
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(191,164,107,0.3);
+        }
+    </style>
+</head>
+<body class="text-slate-900">
+
+<!-- Header (UNCHANGED) -->
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 hover:shadow-xl">
+    <div class="bg-white/95 backdrop-blur-2xl border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between">
+                <div class="flex items-center gap-4 cursor-pointer">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-br from-gray-900 to-gray-700 flex items-center justify-center shadow-lg logo-circle transition-all">
+                        <span class="text-white text-2xl font-bold">R</span>
+                    </div>
+                    <div class="leading-tight">
+                        <p class="text-xl sm:text-2xl font-bold text-gray-900">Advocate Rohit Khinchi</p>
+                        <p class="hidden sm:block text-sm tracking-wide text-gray-500 uppercase">Premium Legal Consultant</p>
+                    </div>
+                </div>
+                <nav class="hidden lg:flex items-center gap-12">
+                    <a href="/frontend/indexMain.html" class="nav-link">Home</a>
+                    <a href="/frontend/aboutus.html" class="nav-link">About</a>
+                    <a href="/frontend/service.html" class="nav-link">Services</a>
+                    <a href="/frontend/awardAchivement.html" class="nav-link">Awards</a>
+                    <a href="/frontend/mediaNews.html" class="nav-link">Media</a>
+                    <a href="/frontend/contact.html" class="nav-link">Contact</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <a href="#consultation" class="hidden md:inline-flex items-center px-7 py-3 rounded-full text-sm font-bold bg-gradient-to-r from-amber-500 to-yellow-600 text-gray-900 shadow-lg cta-btn">
+                        Book Consultation
+                    </a>
+                    <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center w-12 h-12 rounded-full border-2 border-gray-300 text-gray-700 hover:bg-gold hover:text-white hover:border-gold transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="mobileMenu" class="lg:hidden hidden bg-white/98 backdrop-blur-2xl border-b border-gray-200 shadow-2xl">
+        <nav class="px-8 py-8 space-y-2">
+            <a href="/frontend/indexMain.html" class="mobile-link">Home</a>
+            <a href="/frontend/aboutus.html" class="mobile-link">About Us</a>
+            <a href="/frontend/service.html" class="mobile-link">Services</a>
+            <a href="/frontend/awardAchivement.html" class="mobile-link">Awards & Achievements</a>
+            <a href="/frontend/mediaNews.html" class="mobile-link">Media & Newsletter</a>
+            <a href="/frontend/contact.html" class="mobile-link">Contact</a>
+            <a href="#consultation" class="mt-6 inline-flex w-full justify-center px-7 py-4 rounded-full text-base font-bold bg-gradient-to-r from-amber-500 to-yellow-600 text-gray-900 shadow-lg cta-btn">
+                Book Consultation
+            </a>
+        </nav>
+    </div>
+</header>
+
+<main class="pt-12 bg-[#FDFCF8]">
+
+    <section class="service-hero">
+        <h1>Our Legal Services</h1>
+        <p>Advocate Rohit Khinchi offers expert, dedicated representation across a wide range of legal domains with integrity and precision.</p>
+    </section>
+
+    <section class="service-grid">
+        <!-- Criminal Law -->
+        <div class="service-card">
+            <img src="https://www.shutterstock.com/image-illustration/arrest-crime-violence-concept-handcuffs-600nw-1949648617.jpg" alt="Criminal Law" class="service-image">
+            <div class="service-content">
+                <i class="fas fa-gavel service-icon"></i>
+                <h2 class="service-title">Criminal Law</h2>
+                <p class="service-desc">Comprehensive representation in all types of criminal cases across various courts in Rajasthan.</p>
+                <ul class="service-list">
+                    <li>Bail Applications
+                        <ul><li>Regular Bail</li><li>Anticipatory Bail</li><li>Bail Cancellation & Opposition</li></ul>
+                    </li>
+                    <li>FIR Related Matters
+                        <ul><li>FIR Registration Assistance</li><li>FIR Quashing</li><li>Pre-arrest Protection</li></ul>
+                    </li>
+                    <li>Cheque Bounce Cases (NI Act Section 138)</li>
+                    <li>Criminal Appeals & Revisions</li>
+                    <li>Special Cases (498A, SC/ST, Cyber Crime, etc.)</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Matrimonial & Family Law -->
+        <div class="service-card">
+            <img src="https://media.istockphoto.com/id/1786574202/photo/divorce-concept-gavel-wedding-rings-and-paper-cutout-of-family-on-wooden-table.jpg?s=612x612&w=0&k=20&c=jbaAWT357AV00WRGVYk18vUz1ILt1IODzY4MDEqxxds=" alt="Family Law" class="service-image">
+            <div class="service-content">
+                <i class="fas fa-heart-broken service-icon"></i>
+                <h2 class="service-title">Matrimonial & Family Law</h2>
+                <p class="service-desc">Empathetic and solution-oriented assistance in marriage-related disputes.</p>
+                <ul class="service-list">
+                    <li>Divorce Proceedings (Mutual & Contested)</li>
+                    <li>Domestic Violence Cases</li>
+                    <li>Child Custody & Maintenance</li>
+                    <li>Matrimonial Disputes (RCR, Nullity, etc.)</li>
+                    <li>Alternative Dispute Resolution & Mediation</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Civil Law -->
+        <div class="service-card">
+            <img src="https://thumbs.dreamstime.com/b/businessmen-handshake-seals-deal-contract-agreement-partners-lawyers-discuss-legal-justice-scale-table-law-concept-team-work-390158118.jpg" alt="Civil Law" class="service-image">
+            <div class="service-content">
+                <i class="fas fa-balance-scale service-icon"></i>
+                <h2 class="service-title">Civil Law</h2>
+                <p class="service-desc">Expert guidance in civil disputes with professional case management.</p>
+                <ul class="service-list">
+                    <li>Property Disputes</li>
+                    <li>Recovery & Compensation Suits</li>
+                    <li>Injunctions & Stay Orders</li>
+                    <li>Contractual Matters</li>
+                    <li>Landlord-Tenant Disputes</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Property & Real Estate Law -->
+        <div class="service-card">
+            <img src="https://assets-news.housing.com/news/wp-content/uploads/2020/06/27102756/Key-legal-checklist-for-buying-a-property-FB-1200x700-compressed.jpg" alt="Real Estate Law" class="service-image">
+            <div class="service-content">
+                <i class="fas fa-home service-icon"></i>
+                <h2 class="service-title">Property & Real Estate Law</h2>
+                <p class="service-desc">Specialized support for property transactions and disputes.</p>
+                <ul class="service-list">
+                    <li>Title Verification & Due Diligence</li>
+                    <li>Property Registration</li>
+                    <li>Documentation Review</li>
+                    <li>Builder-Buyer Disputes</li>
+                    <li>Property Litigation</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Legal Drafting -->
+        <div class="service-card">
+            <img src="https://thumbs.dreamstime.com/b/businesswoman-signing-legal-document-pen-cartoon-style-hand-signing-document-pen-cartoon-illustration-showcasing-351656949.jpg" alt="Legal Drafting" class="service-image">
+            <div class="service-content">
+                <i class="fas fa-file-signature service-icon"></i>
+                <h2 class="service-title">Legal Drafting & Documentation</h2>
+                <p class="service-desc">Professional drafting of all legal documents.</p>
+                <ul class="service-list">
+                    <li>Legal Notices</li>
+                    <li>Affidavits & Declarations</li>
+                    <li>Sale Deeds & Agreements</li>
+                    <li>Wills, PoA, MoU</li>
+                    <li>Business Contracts</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Legal Advisory -->
+        <div class="service-card">
+            <img src="https://www.shutterstock.com/image-vector/lawyer-discussing-clients-judge-consultation-260nw-1513713767.jpg" alt="Legal Consultation" class="service-image">
+            <div class="service-content">
+                <i class="fas fa-handshake service-icon"></i>
+                <h2 class="service-title">Legal Advisory & Consultation</h2>
+                <p class="service-desc">Expert opinions for personal, professional, and business matters.</p>
+                <ul class="service-list">
+                    <li>Pre-litigation Advice</li>
+                    <li>Case Strategy Planning</li>
+                    <li>Document Review</li>
+                    <li>In-person / Online / Emergency Consultation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="courts-section">
+        <h2>Courts of Practice</h2>
+        <p class="mb-8 text-lg text-gray-600">Advocate Rohit Khinchi regularly appears before the following courts:</p>
+        <table class="courts-table">
+            <thead>
+                <tr>
+                    <th>Court</th>
+                    <th>Jurisdiction / Case Types</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="Court">Rajasthan High Court, Jaipur</td>
+                    <td data-label="Jurisdiction">Appeals, Writ Petitions, Bail Matters</td>
+                </tr>
+                <tr>
+                    <td data-label="Court">District Courts – Jaipur</td>
+                    <td data-label="Jurisdiction">All Civil & Criminal Matters</td>
+                </tr>
+                <tr>
+                    <td data-label="Court">District Courts – Hanumangarh</td>
+                    <td data-label="Jurisdiction">All Civil & Criminal Matters</td>
+                </tr>
+                <tr>
+                    <td data-label="Court">District Courts – Jaisalmer</td>
+                    <td data-label="Jurisdiction">All Civil & Criminal Matters</td>
+                </tr>
+                <tr>
+                    <td data-label="Court">Session Courts</td>
+                    <td data-label="Jurisdiction">Criminal Trials & Appeals</td>
+                </tr>
+                <tr>
+                    <td data-label="Court">Family Courts</td>
+                    <td data-label="Jurisdiction">Matrimonial & Family Disputes</td>
+                </tr>
+                <tr>
+                    <td data-label="Court">Special Courts</td>
+                    <td data-label="Jurisdiction">SC/ST, Cyber Crime, etc.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Enhanced CTA Section -->
+    <section class="cta-section">
+        <div class="max-w-5xl mx-auto">
+            <div class="inline-flex items-center gap-4 mb-8 bg-white px-6 py-3 rounded-full shadow-lg">
+                <span class="text-sm font-semibold uppercase text-gray-600">Languages:</span>
+                <span class="text-base font-medium text-gray-800">Hindi & English</span>
+            </div>
+            <h2>Need Immediate Legal Assistance?</h2>
+            <p>Advocate Rohit Khinchi provides emergency legal support and strategic consultations across all major courts in Rajasthan.</p>
+            <div class="cta-buttons">
+                <a href="tel:+918824450020" class="btn-primary text-lg px-10">
+                    <i class="fas fa-phone-alt"></i> Call Now
+                </a>
+                <a href="/frontend/contact.html" class="btn-secondary text-lg px-10">
+                    <i class="fas fa-calendar-check"></i> Book Online Consultation
+                </a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer (UNCHANGED) -->
+<footer class="bg-slate-950 text-gray-300 py-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+            
+            <div class="space-y-4">
+                <h2 class="text-white text-xl font-bold tracking-tight uppercase">Advocate Rohit Khinchi<span class="text-blue-500">.</span></h2>
+                <p class="text-sm leading-relaxed">
+                    Providing world-class legal excellence and strategic advocacy. We protect your interests with integrity and precision.
+                </p>
+                <div class="flex space-x-4 pt-2">
+                    <a href="linkedin.com/in/advocate-rohit-khinchi-459395242" class="hover:text-white transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Practice Areas</h3>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Corporate Law</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Intellectual Property</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Civil Litigation</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Real Estate Law</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Navigation</h3>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Home</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">About Us</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Services</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Media & Newsletter</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Office</h3>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-start">
+                        <span class="mr-3 text-blue-500 underline"><i class="fas fa-map-marker-alt"></i></span>
+                         A-151, near Kardhani Police Station,<br>Kardhani Govindpura, Govindpura, Jhotwara,<br>Jaipur, Rajasthan 302044
+                    </li>
+                    <li class="flex items-center">
+                        <span class="mr-3 text-blue-500"><i class="fas fa-phone-alt"></i></span>
+                        +91 88244 50020
+                    </li>
+                    <li class="flex items-center">
+                        <span class="mr-3 text-blue-500"><i class="fas fa-envelope"></i></span>
+                        advocate.rohit3087@gmail.com
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-xs text-gray-500">
+                &copy; 2025 ADVMARC Law Firm. All rights reserved.
+            </p>
+            <div class="flex space-x-6 text-xs text-gray-500">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                <a href="#" class="hover:text-white transition-colors">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+</script>
+</body>
+</html>

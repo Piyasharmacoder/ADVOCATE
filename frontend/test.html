@@ -466,5 +466,42 @@ document.addEventListener('DOMContentLoaded', () => {
 
         counterObserver.observe(document.querySelector('.grid-cols-3'));
     </script>
+    
+
+// Contact Form - Web3Forms Integration code 
+
+<form action="https://api.web3forms.com/submit" method="POST" id="contactForm" class="space-y-8">
+    
+    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+    
+    <input type="hidden" name="redirect" value="https://web3forms.com/success">
+
+    <div class="grid md:grid-cols-2 gap-8">
+        <div class="relative group/input">
+            <input type="text" name="name" required class="form-input w-full px-6 py-4 rounded-2xl bg-slate-50 border border-transparent outline-none focus:border-gold/50 focus:bg-white transition-all pt-7 text-sm font-semibold" placeholder=" ">
+            <label class="absolute left-6 top-2 text-[10px] font-black uppercase tracking-widest text-slate-400 transition-all group-focus-within/input:text-gold group-focus-within/input:translate-x-1">Full Name</label>
+        </div>
+
+        <div class="relative group/input">
+            <input type="tel" name="phone" required class="form-input w-full px-6 py-4 rounded-2xl bg-slate-50 border border-transparent outline-none focus:border-gold/50 focus:bg-white transition-all pt-7 text-sm font-semibold" placeholder=" ">
+            <label class="absolute left-6 top-2 text-[10px] font-black uppercase tracking-widest text-slate-400 transition-all group-focus-within/input:text-gold group-focus-within/input:translate-x-1">Contact Number</label>
+        </div>
+
+        <div class="relative group/input md:col-span-2">
+            <input type="email" name="email" required class="form-input w-full px-6 py-4 rounded-2xl bg-slate-50 border border-transparent outline-none focus:border-gold/50 focus:bg-white transition-all pt-7 text-sm font-semibold" placeholder=" ">
+            <label class="absolute left-6 top-2 text-[10px] font-black uppercase tracking-widest text-slate-400 transition-all group-focus-within/input:text-gold group-focus-within/input:translate-x-1">Email Address</label>
+        </div>
+        
+        <div class="relative group/input md:col-span-2">
+            <textarea name="message" rows="4" required class="form-input w-full px-6 py-4 rounded-2xl bg-slate-50 border border-transparent outline-none focus:border-gold/50 focus:bg-white transition-all pt-7 text-sm font-semibold resize-none" placeholder=" "></textarea>
+            <label class="absolute left-6 top-2 text-[10px] font-black uppercase tracking-widest text-slate-400 transition-all group-focus-within/input:text-gold group-focus-within/input:translate-x-1">Case Legal Requirement</label>
+        </div>
+    </div>
+
+    <button type="submit" class="premium-btn w-full py-5 bg-navy text-gold text-xs font-black uppercase tracking-[0.4em] rounded-2xl flex items-center justify-center gap-4 group transition-all duration-300 hover:bg-gold hover:text-navy hover:shadow-xl hover:shadow-gold/20">
+        <span>Send Message</span>
+        <i class="fa-solid fa-paper-plane transition-transform duration-300 group-hover:translate-x-2 group-hover:-translate-y-1"></i>
+    </button>
+</form>
 </body>
 </html>

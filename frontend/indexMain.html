@@ -17,39 +17,56 @@
 
 
 /* header  Navigation Links */
+.nav-link {
+            position: relative;
+            font-size: 14px;
+            font-weight: 500;
+            color: #4b5563;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #BFA46B;
+            transform: translateY(-3px);
+        }
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background: #BFA46B;
+            transition: width 0.4s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
 
-        .nav-link {
-    position: relative;
-    font-size: 14px;
-    font-weight: 500;
-    color: #4b5563;
-    transition: color 0.3s ease;
-}
-.nav-link:hover {
-    color: #BFA46B;
-}
-.nav-link::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -6px;
-    width: 0;
-    height: 2px;
-    background: #BFA46B;
-    transition: width 0.3s ease;
-}
-.nav-link:hover::after {
-    width: 100%;
-}
+        /* Mobile Links */
+        .mobile-link {
+            display: block;
+            font-size: 16px;
+            font-weight: 500;
+            color: #1f2937;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+            transition: color 0.3s ease, padding-left 0.3s ease;
+        }
+        .mobile-link:hover {
+            color: #BFA46B;
+            padding-left: 8px;
+        }
 
-.mobile-link {
-    display: block;
-    font-size: 15px;
-    font-weight: 500;
-    color: #1f2937;
-    padding: 10px 0;
-    border-bottom: 1px solid #e5e7eb;
-}
+        /* Button Hover */
+        .cta-btn {
+           transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-btn:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 20px 30px -10px rgba(191, 164, 107, 0.4);
+        }
 /* header Navigation Links end  */
 
 
@@ -127,96 +144,49 @@
 <body class="text-gray-900">
 
    <!-- Premium Responsive Header -->
-<header class="fixed top-0 left-0 right-0 z-50">
-    <div class="bg-white/90 backdrop-blur-xl border-b border-gray-200 shadow-sm">
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 hover:shadow-xl">
+    <div class="bg-white/95 backdrop-blur-2xl border-b border-gray-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex h-20 items-center justify-between">
-
-                <!-- Brand -->
-                <div class="flex items-center gap-3">
-                    <div
-                        class="w-11 h-11 rounded-full
-                               bg-gradient-to-br from-gray-900 to-gray-700
-                               flex items-center justify-center
-                               shadow-md">
-                        <span class="text-white text-xl font-bold">R</span>
+                <div class="flex items-center gap-4 cursor-pointer">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-br from-gray-900 to-gray-700 flex items-center justify-center shadow-lg logo-circle transition-all">
+                        <span class="text-white text-2xl font-bold">R</span>
                     </div>
                     <div class="leading-tight">
-                        <p class="text-lg sm:text-xl font-bold text-gray-900">
-                            Advocate Rohit Khinchi
-                        </p>
-                        <p class="hidden sm:block text-xs tracking-wide text-gray-500 uppercase">
-                            Legal Consultant
-                        </p>
+                        <p class="text-xl sm:text-2xl font-bold text-gray-900">Advocate Rohit Khinchi</p>
+                        <p class="hidden sm:block text-sm tracking-wide text-gray-500 uppercase">Premium Legal Consultant</p>
                     </div>
                 </div>
-
-                <!-- Desktop Navigation -->
-                <nav class="hidden lg:flex items-center gap-10">
-                    <a href="#" class="nav-link">Home</a>
-                    <a href="#" class="nav-link">About Us</a>
-                    <a href="#" class="nav-link">Services</a>
-                    <a href="#" class="nav-link">Awards</a>
-                    <a href="#" class="nav-link">Media</a>
-                    <a href="#" class="nav-link">Contact</a>
+                <nav class="hidden lg:flex items-center gap-12">
+                    <a href="/frontend/indexMain.html" class="nav-link">Home</a>
+                    <a href="/frontend/aboutus.html" class="nav-link">About</a>
+                    <a href="/frontend/service.html" class="nav-link">Services</a>
+                    <a href="/frontend/awardAchivement.html" class="nav-link">Awards</a>
+                    <a href="/frontend/mediaNews.html" class="nav-link">Media</a>
+                    <a href="/frontend/contact.html" class="nav-link">Contact</a>
                 </nav>
-
-                <!-- CTA + Mobile Button -->
                 <div class="flex items-center gap-4">
-                    <a
-                        href="#consultation"
-                        class="hidden md:inline-flex items-center
-                               px-6 py-2.5 rounded-full
-                               text-sm font-semibold
-                               bg-gradient-to-r from-amber-400 to-yellow-600
-                               text-gray-900
-                               shadow-md
-                               hover:shadow-lg hover:-translate-y-0.5
-                               transition">
+                    <a href="#consultation" class="hidden md:inline-flex items-center px-7 py-3 rounded-full text-sm font-bold bg-gradient-to-r from-amber-500 to-yellow-600 text-gray-900 shadow-lg cta-btn">
                         Book Consultation
                     </a>
-
-                    <!-- Mobile Menu Button -->
-                    <button
-                        id="menuBtn"
-                        class="lg:hidden inline-flex items-center justify-center
-                               w-11 h-11 rounded-full
-                               border border-gray-300
-                               text-gray-700
-                               hover:bg-gray-100 transition">
+                    <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center w-12 h-12 rounded-full border-2 border-gray-300 text-gray-700 hover:bg-gold hover:text-white hover:border-gold transition-all">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                  d="M4 6h16M4 12h16M4 18h16"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
                         </svg>
                     </button>
                 </div>
             </div>
         </div>
     </div>
-
-    <!-- Mobile Menu -->
-    <div
-        id="mobileMenu"
-        class="lg:hidden hidden
-               bg-white/95 backdrop-blur-xl
-               border-b border-gray-200
-               shadow-lg">
-        <nav class="px-6 py-6 space-y-4">
-            <a href="#" class="mobile-link">Home</a>
-            <a href="#" class="mobile-link">About Us</a>
-            <a href="#" class="mobile-link">Services</a>
-            <a href="#" class="mobile-link">Awards & Achievements</a>
-            <a href="#" class="mobile-link">Media & Newsletter</a>
-            <a href="#" class="mobile-link">Contact</a>
-
-            <a
-                href="#consultation"
-                class="mt-4 inline-flex w-full justify-center
-                       px-6 py-3 rounded-full
-                       text-sm font-semibold
-                       bg-gradient-to-r from-amber-400 to-yellow-600
-                       text-gray-900
-                       shadow-md">
+    <div id="mobileMenu" class="lg:hidden hidden bg-white/98 backdrop-blur-2xl border-b border-gray-200 shadow-2xl">
+        <nav class="px-8 py-8 space-y-2">
+            <a href="/frontend/indexMain.html" class="mobile-link">Home</a>
+            <a href="/frontend/aboutus.html" class="mobile-link">About Us</a>
+            <a href="/frontend/service.html" class="mobile-link">Services</a>
+            <a href="/frontend/awardAchivement.html" class="mobile-link">Awards & Achievements</a>
+            <a href="/frontend/mediaNews.html" class="mobile-link">Media & Newsletter</a>
+            <a href="/frontend/contact.html" class="mobile-link">Contact</a>
+            <a href="#consultation" class="mt-6 inline-flex w-full justify-center px-7 py-4 rounded-full text-base font-bold bg-gradient-to-r from-amber-500 to-yellow-600 text-gray-900 shadow-lg cta-btn">
                 Book Consultation
             </a>
         </nav>
@@ -922,17 +892,18 @@
 </section>
 
  
+    <!-- Footer -->
 <footer class="bg-slate-950 text-gray-300 py-16 border-t border-slate-800">
     <div class="max-w-7xl mx-auto px-6">
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
             
             <div class="space-y-4">
-                <h2 class="text-white text-2xl font-bold tracking-tight">ADVMARC<span class="text-blue-500">.</span></h2>
+                <h2 class="text-white text-xl font-bold tracking-tight uppercase">Advocate Rohit Khinchi<span class="text-blue-500">.</span></h2>
                 <p class="text-sm leading-relaxed">
                     Providing world-class legal excellence and strategic advocacy. We protect your interests with integrity and precision.
                 </p>
                 <div class="flex space-x-4 pt-2">
-                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="linkedin.com/in/advocate-rohit-khinchi-459395242" class="hover:text-white transition-colors"><i class="fab fa-linkedin-in"></i></a>
                     <a href="#" class="hover:text-white transition-colors"><i class="fab fa-twitter"></i></a>
                     <a href="#" class="hover:text-white transition-colors"><i class="fab fa-instagram"></i></a>
                 </div>
@@ -964,15 +935,15 @@
                 <ul class="space-y-4 text-sm">
                     <li class="flex items-start">
                         <span class="mr-3 text-blue-500 underline"><i class="fas fa-map-marker-alt"></i></span>
-                        123 Justice Plaza, Financial District,<br>New York, NY 10005
+                         A-151, near Kardhani Police Station,<br>Kardhani Govindpura, Govindpura, Jhotwara,<br>Jaipur, Rajasthan 302044
                     </li>
                     <li class="flex items-center">
                         <span class="mr-3 text-blue-500"><i class="fas fa-phone-alt"></i></span>
-                        +1 (555) 000-1234
+                        +91 88244 50020
                     </li>
                     <li class="flex items-center">
                         <span class="mr-3 text-blue-500"><i class="fas fa-envelope"></i></span>
-                        contact@advmarc.com
+                        advocate.rohit3087@gmail.com
                     </li>
                 </ul>
             </div>
@@ -993,10 +964,13 @@
 
 
 <script>
+
     // Mobile Menu Toggle
-    document.getElementById('menuBtn').addEventListener('click', () => {
-    document.getElementById('mobileMenu').classList.toggle('hidden');
-});
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
 
     //  hero section Image Slider with Ken Burns Effect
 document.addEventListener('DOMContentLoaded', () => {
