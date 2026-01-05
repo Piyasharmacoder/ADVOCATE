@@ -19,6 +19,9 @@
             }
         }
     </script>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
     <!-- Font Awesome for icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Cormorant+Garamond:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -84,6 +87,190 @@
             box-shadow: 0 20px 30px -10px rgba(191, 164, 107, 0.4);
         }
 /* header Navigation Links end  */
+
+
+
+  .gold-divider{
+    width: 120px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #BFA46B, transparent);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .gold-divider::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -40%;
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, #FFD700, transparent);
+    animation: shimmer 2.2s infinite;
+  }
+
+  @keyframes shimmer{
+    0%{ left: -40%; }
+    100%{ left: 100%; }
+  }
+
+  .icon-circle{
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 20px;
+    border: 2px solid #BFA46B;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: #BFA46B;
+    transition: all .4s ease;
+  }
+
+  .group:hover .icon-circle{
+    transform: scale(1.12) rotate(4deg);
+    box-shadow: 0 0 18px rgba(191,164,107,.6);
+  }
+
+  .card-title{
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #0f172a;
+  }
+
+  .card-text{
+    font-size: 0.95rem;
+    color: #475569;
+  }
+
+
+
+
+  /* Gold divider */
+  .gold-divider{
+    width:120px;
+    height:3px;
+    background:linear-gradient(90deg,transparent,#BFA46B,transparent);
+    position:relative;
+    overflow:hidden;
+  }
+  .gold-divider::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-40%;
+    width:40%;
+    height:100%;
+    background:linear-gradient(90deg,transparent,#FFD700,transparent);
+    animation:shimmer 2.2s infinite;
+  }
+  @keyframes shimmer{
+    from{left:-40%;}
+    to{left:100%;}
+  }
+
+  /* Office Cards */
+  .office-card{
+    background:rgba(255,255,255,.75);
+    backdrop-filter:blur(12px);
+    border-radius:22px;
+    padding:40px 34px;
+    border:1px solid rgba(15,23,42,.08);
+    text-align:center;
+    position:relative;
+    transition:.45s;
+  }
+  .office-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 30px 60px rgba(15,23,42,.25);
+    border-color:#BFA46B;
+  }
+
+  .office-icon{
+    width:70px;
+    height:70px;
+    margin:0 auto 20px;
+    border-radius:9999px;
+    border:2px solid #BFA46B;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    color:#BFA46B;
+    transition:.45s;
+  }
+  .office-card:hover .office-icon{
+    background:#BFA46B;
+    color:#0f172a;
+    box-shadow:0 0 22px rgba(191,164,107,.6);
+    transform:scale(1.1) rotate(4deg);
+  }
+
+  .office-title{
+    font-size:1.5rem;
+    font-weight:600;
+    margin-bottom:14px;
+    color:#0f172a;
+  }
+  .office-text{
+    font-size:1rem;
+    color:#475569;
+    line-height:1.7;
+  }
+
+  /* Contact */
+  .contact-item{
+    background:#0f172a;
+    color:#fff;
+    border-radius:18px;
+    padding:28px;
+    transition:.4s;
+  }
+  .contact-item i{
+    font-size:26px;
+    color:#BFA46B;
+    margin-bottom:10px;
+    display:block;
+  }
+  .contact-item:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(15,23,42,.45);
+  }
+
+  /* Consultation Cards */
+  .consult-card{
+    width:160px;
+    height:140px;
+    background:#fff;
+    border-radius:20px;
+    border:1px solid rgba(15,23,42,.08);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    transition:.4s;
+  }
+  .consult-card i{
+    font-size:30px;
+    color:#BFA46B;
+    margin-bottom:10px;
+  }
+  .consult-card:hover{
+    background:#0f172a;
+    color:#fff;
+    transform:translateY(-10px);
+  }
+  .consult-card:hover i{
+    color:#FFD700;
+  }
+
+
+
+
+
+
     </style>
 </head>
 <body class="text-gray-900">
@@ -103,8 +290,8 @@
                     </div>
                 </div>
                 <nav class="hidden lg:flex items-center gap-12">
-                    <a href="/frontend/indexMain.html" class="nav-link">Home</a>
-                    <a href="/frontend/aboutus.html" class="nav-link">About</a>
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="/aboutus.html" class="nav-link">About</a>
                     <a href="/frontend/service.html" class="nav-link">Services</a>
                     <a href="/frontend/awardAchivement.html" class="nav-link">Awards</a>
                     <a href="/frontend/mediaNews.html" class="nav-link">Media</a>
@@ -125,8 +312,8 @@
     </div>
     <div id="mobileMenu" class="lg:hidden hidden bg-white/98 backdrop-blur-2xl border-b border-gray-200 shadow-2xl">
         <nav class="px-8 py-8 space-y-2">
-            <a href="/frontend/indexMain.html" class="mobile-link">Home</a>
-            <a href="/frontend/aboutus.html" class="mobile-link">About Us</a>
+            <a href="/" class="mobile-link">Home</a>
+            <a href="/aboutus.html" class="mobile-link">About Us</a>
             <a href="/frontend/service.html" class="mobile-link">Services</a>
             <a href="/frontend/awardAchivement.html" class="mobile-link">Awards & Achievements</a>
             <a href="/frontend/mediaNews.html" class="mobile-link">Media & Newsletter</a>
@@ -182,117 +369,364 @@
         </section>
 
         <!-- 4. Professional Journey & Education (Kept as is) -->
-        <section class="py-12">
-            <h2 class="text-3xl font-bold text-center mb-8">Professional Journey & Education</h2>
-            <div class="max-w-3xl mx-auto">
-                <ul class="relative border-l-4 border-gold pl-8 space-y-8">
-                    <li class="relative">
-                        <div class="absolute -left-3 w-6 h-6 bg-gold rounded-full"></div>
-                        <h3 class="text-xl font-semibold">LL.M – Master of Laws</h3>
-                        <p class="text-lg">Advanced legal studies focusing on specialized areas of law.</p>
-                    </li>
-                    <li class="relative">
-                        <div class="absolute -left-3 w-6 h-6 bg-gold rounded-full"></div>
-                        <h3 class="text-xl font-semibold">LL.B – Bachelor of Laws</h3>
-                        <p class="text-lg">Foundational degree in legal principles and practices.</p>
-                    </li>
-                    <li class="relative">
-                        <div class="absolute -left-3 w-6 h-6 bg-gold rounded-full"></div>
-                        <h3 class="text-xl font-semibold">B.Com – Bachelor of Commerce</h3>
-                        <p class="text-lg">Business and commerce education providing a strong analytical base.</p>
-                    </li>
-                    <li class="relative">
-                        <div class="absolute -left-3 w-6 h-6 bg-gold rounded-full"></div>
-                        <h3 class="text-xl font-semibold">Courtroom Experience</h3>
-                        <p class="text-lg">Extensive hands-on experience in strategic case handling across various courts.</p>
-                    </li>
-                </ul>
+ <section class="py-24 bg-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-[0.03] pointer-events-none">
+        <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#D4AF37" stroke-width="1"/>
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+        </svg>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 relative">
+        <div class="flex flex-col items-center mb-20">
+            <span class="text-gold font-black uppercase tracking-[0.4em] text-[10px] mb-4">Academic & Professional Background</span>
+            <h2 class="text-4xl md:text-6xl font-bold text-navy text-center">Professional <span class="text-gold italic font-serif">Roadmap</span></h2>
+            <div class="w-16 h-1.5 bg-gold mt-6 rounded-full"></div>
+        </div>
+
+        <div class="relative">
+            <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-transparent via-gold/40 to-transparent"></div>
+
+            <div class="space-y-24">
+                
+                <div class="relative flex flex-col md:flex-row items-center justify-between group">
+                    <div class="hidden md:block md:w-[45%]"></div>
+                    <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-10 h-10 bg-white border-2 border-gold rounded-xl rotate-45 z-10 flex items-center justify-center transition-all duration-500 group-hover:bg-navy group-hover:rotate-[225deg] group-hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                        <i class="fa-solid fa-graduation-cap text-gold text-xs -rotate-45 group-hover:rotate-[135deg] transition-all duration-500"></i>
+                    </div>
+                    <div class="w-full md:w-[45%] pl-16 md:pl-0">
+                        <div class="relative bg-white p-8 rounded-[2rem] border border-slate-100 shadow-[0_15px_40px_rgba(0,0,0,0.03)] transition-all duration-500 group-hover:-translate-y-4 group-hover:shadow-2xl group-hover:border-gold/30">
+                            <span class="absolute -top-4 right-8 bg-navy text-gold text-[9px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest shadow-lg">Post Graduation</span>
+                            <h3 class="text-2xl font-bold text-navy mb-3">LL.M – Master of Laws</h3>
+                            <p class="text-slate-500 leading-relaxed text-sm italic">"Advanced legal studies focusing on specialized areas of law and jurisprudence."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex flex-col md:flex-row-reverse items-center justify-between group">
+                    <div class="hidden md:block md:w-[45%]"></div>
+                    <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-10 h-10 bg-white border-2 border-gold rounded-xl rotate-45 z-10 flex items-center justify-center transition-all duration-500 group-hover:bg-navy group-hover:rotate-[225deg] group-hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                        <i class="fa-solid fa-scale-balanced text-gold text-xs -rotate-45 group-hover:rotate-[135deg] transition-all duration-500"></i>
+                    </div>
+                    <div class="w-full md:w-[45%] pl-16 md:pl-0">
+                        <div class="relative bg-white p-8 rounded-[2rem] border border-slate-100 shadow-[0_15px_40px_rgba(0,0,0,0.03)] transition-all duration-500 group-hover:-translate-y-4 group-hover:shadow-2xl group-hover:border-gold/30">
+                            <span class="absolute -top-4 left-8 bg-navy text-gold text-[9px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest shadow-lg">Legal Foundation</span>
+                            <h3 class="text-2xl font-bold text-navy mb-3">LL.B – Bachelor of Laws</h3>
+                            <p class="text-slate-500 leading-relaxed text-sm italic">"Foundational degree in legal principles, ethics, and comprehensive legal practices."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex flex-col md:flex-row items-center justify-between group">
+                    <div class="hidden md:block md:w-[45%]"></div>
+                    <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-10 h-10 bg-white border-2 border-gold rounded-xl rotate-45 z-10 flex items-center justify-center transition-all duration-500 group-hover:bg-navy group-hover:rotate-[225deg] group-hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                        <i class="fa-solid fa-chart-line text-gold text-xs -rotate-45 group-hover:rotate-[135deg] transition-all duration-500"></i>
+                    </div>
+                    <div class="w-full md:w-[45%] pl-16 md:pl-0">
+                        <div class="relative bg-white p-8 rounded-[2rem] border border-slate-100 shadow-[0_15px_40px_rgba(0,0,0,0.03)] transition-all duration-500 group-hover:-translate-y-4 group-hover:shadow-2xl group-hover:border-gold/30">
+                            <span class="absolute -top-4 right-8 bg-navy text-gold text-[9px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest shadow-lg">Commerce Base</span>
+                            <h3 class="text-2xl font-bold text-navy mb-3">B.Com – Bachelor of Commerce</h3>
+                            <p class="text-slate-500 leading-relaxed text-sm italic">"Business education providing a strong analytical base for corporate and commercial litigation."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex flex-col md:flex-row-reverse items-center justify-between group">
+                    <div class="hidden md:block md:w-[45%]"></div>
+                    <div class="absolute left-4 md:left-1/2 md:-translate-x-1/2 w-10 h-10 bg-white border-2 border-gold rounded-xl rotate-45 z-10 flex items-center justify-center transition-all duration-500 group-hover:bg-navy group-hover:rotate-[225deg] group-hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                        <i class="fa-solid fa-gavel text-gold text-xs -rotate-45 group-hover:rotate-[135deg] transition-all duration-500"></i>
+                    </div>
+                    <div class="w-full md:w-[45%] pl-16 md:pl-0">
+                        <div class="relative bg-white p-8 rounded-[2rem] border border-slate-100 shadow-[0_15px_40px_rgba(0,0,0,0.03)] transition-all duration-500 group-hover:-translate-y-4 group-hover:shadow-2xl group-hover:border-gold/30">
+                            <span class="absolute -top-4 left-8 bg-navy text-gold text-[9px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest shadow-lg">Professional Merit</span>
+                            <h3 class="text-2xl font-bold text-navy mb-3">Courtroom Experience</h3>
+                            <p class="text-slate-500 leading-relaxed text-sm italic">"Extensive hands-on experience in strategic case handling and advocacy across various courts."</p>
+                        </div>
+                    </div>
+                </div>
+
             </div>
-        </section>
+        </div>
+    </div>
+</section>
+
 
         <!-- 5. Why Choose Us Section (Updated with more items, icons, hover effects) -->
-        <section class="py-12 bg-gray-100">
-            <h2 class="text-3xl font-bold text-center mb-8">Why Choose Us?</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
-                    <i class="fas fa-gavel text-4xl text-gold mb-4"></i>
-                    <h3 class="text-xl font-semibold mb-2">7+ Years of Legal Experience</h3>
-                    <p>Proven track record across multiple practice areas</p>
+<section class="relative py-24 bg-gradient-to-b from-slate-50 to-slate-100 overflow-hidden">
+
+  <!-- Subtle Legal Watermark -->
+  <div class="absolute inset-0 flex justify-center items-center pointer-events-none">
+    <span class="text-[220px] font-bold text-slate-200/30 select-none">⚖️</span>
+  </div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-20">
+      <h2 class="text-4xl md:text-5xl font-bold tracking-wide text-[#BFA46B]">
+        Why Choose Us
+      </h2>
+
+      <!-- Animated Gold Divider -->
+      <div class="flex justify-center mt-6">
+        <span class="gold-divider"></span>
+      </div>
+
+      <p class="mt-6 text-slate-600 max-w-2xl mx-auto">
+        Professional excellence backed by experience, ethics, and proven results
+      </p>
+    </div>
+
+    <!-- Cards Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+
+      <!-- CARD -->
+      <div class="reveal group bg-white/70 backdrop-blur-xl border border-slate-200
+                  rounded-2xl p-8 shadow-md transition-all duration-500
+                  hover:-translate-y-4 hover:shadow-2xl hover:border-[#BFA46B] relative overflow-hidden">
+
+        <span class="absolute inset-0 opacity-0 group-hover:opacity-100 transition
+                     bg-gradient-to-br from-[#BFA46B]/20 to-[#0f172a]/20 rounded-2xl"></span>
+
+        <div class="relative z-10 text-center">
+          <div class="icon-circle">
+            <i class="fas fa-gavel"></i>
+          </div>
+          <h3 class="card-title">7+ Years of Legal Experience</h3>
+          <p class="card-text">
+            Proven track record across multiple practice areas
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD -->
+      <div class="reveal group bg-white/70 backdrop-blur-xl border border-slate-200
+                  rounded-2xl p-8 shadow-md transition-all duration-500
+                  hover:-translate-y-4 hover:shadow-2xl hover:border-[#BFA46B] relative overflow-hidden">
+
+        <span class="absolute inset-0 opacity-0 group-hover:opacity-100 transition
+                     bg-gradient-to-br from-[#BFA46B]/20 to-[#0f172a]/20 rounded-2xl"></span>
+
+        <div class="relative z-10 text-center">
+          <div class="icon-circle">
+            <i class="fas fa-balance-scale"></i>
+          </div>
+          <h3 class="card-title">Expert Courtroom Advocacy</h3>
+          <p class="card-text">
+            Strategic arguments with confident representation
+          </p>
+        </div>
+      </div>
+
+      <!-- CARD -->
+      <div class="reveal group bg-white/70 backdrop-blur-xl border border-slate-200
+                  rounded-2xl p-8 shadow-md transition-all duration-500
+                  hover:-translate-y-4 hover:shadow-2xl hover:border-[#BFA46B] relative overflow-hidden">
+
+        <span class="absolute inset-0 opacity-0 group-hover:opacity-100 transition
+                     bg-gradient-to-br from-[#BFA46B]/20 to-[#0f172a]/20 rounded-2xl"></span>
+
+        <div class="relative z-10 text-center">
+          <div class="icon-circle">
+            <i class="fas fa-comments"></i>
+          </div>
+          <h3 class="card-title">Transparent Communication</h3>
+          <p class="card-text">
+            Clear guidance with realistic legal assessment
+          </p>
+        </div>
+      </div>
+        <!-- CARD -->
+        <div class="reveal group bg-white/70 backdrop-blur-xl border border-slate-200
+                    rounded-2xl p-8 shadow-md transition-all duration-500
+                    hover:-translate-y-4 hover:shadow-2xl hover:border-[#BFA46B] relative overflow-hidden">
+            <span class="absolute inset-0 opacity-0 group-hover:opacity-100 transition
+                         bg-gradient-to-br from-[#BFA46B]/20 to-[#0f172a]/20 rounded-2xl"></span>
+            <div class="relative z-10 text-center">
+                <div class="icon-circle">
+                    <i class="fas fa-user-shield"></i>
                 </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
-                    <i class="fas fa-balance-scale text-4xl text-gold mb-4"></i>
-                    <h3 class="text-xl font-semibold mb-2">Expert Courtroom Advocacy</h3>
-                    <p>Strong representation skills and persuasive arguments</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
-                    <i class="fas fa-comments text-4xl text-gold mb-4"></i>
-                    <h3 class="text-xl font-semibold mb-2">Transparent Communication</h3>
-                    <p>Clear explanation of legal processes and realistic case assessment</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
-                    <i class="fas fa-user-tie text-4xl text-gold mb-4"></i>
-                    <h3 class="text-xl font-semibold mb-2">Client-First Approach</h3>
-                    <p>Dedicated attention to individual client needs and concerns</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
-                    <i class="fas fa-shield-alt text-4xl text-gold mb-4"></i>
-                    <h3 class="text-xl font-semibold mb-2">Ethical Practice</h3>
-                    <p>Maintaining highest standards of professional integrity</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
-                    <i class="fas fa-clock text-4xl text-gold mb-4"></i>
-                    <h3 class="text-xl font-semibold mb-2">Quick Response Time</h3>
-                    <p>Prompt attention to urgent legal matters</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
-                    <i class="fas fa-trophy text-4xl text-gold mb-4"></i>
-                    <h3 class="text-xl font-semibold mb-2">High Success Rate</h3>
-                    <p>Particularly in criminal and matrimonial matters</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
-                    <i class="fas fa-video text-4xl text-gold mb-4"></i>
-                    <h3 class="text-xl font-semibold mb-2">Flexible Consultation Options</h3>
-                    <p>Both in-person and online availability</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
-                    <i class="fas fa-dollar-sign text-4xl text-gold mb-4"></i>
-                    <h3 class="text-xl font-semibold mb-2">Affordable Fee Structure</h3>
-                    <p>Transparent and reasonable legal fees</p>
-                </div>
-                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition-all text-center">
-                    <i class="fas fa-briefcase text-4xl text-gold mb-4"></i>
-                    <h3 class="text-xl font-semibold mb-2">Comprehensive Services</h3>
-                    <p>From consultation to final judgment</p>
-                </div>
+                <h3 class="card-title">Client-Centered Approach</h3>
+                <p class="card-text">
+                    Personalized strategies prioritizing client needs
+                </p>
             </div>
-        </section>
+        </div>
+        <!-- CARD -->
+        <div class="reveal group bg-white/70 backdrop-blur-xl border border-slate-200
+                    rounded-2xl p-8 shadow-md transition-all duration-500
+                    hover:-translate-y-4 hover:shadow-2xl hover:border-[#BFA46B] relative overflow-hidden">
+            <span class="absolute inset-0 opacity-0 group-hover:opacity-100 transition
+                         bg-gradient-to-br from-[#BFA46B]/20 to-[#0f172a]/20 rounded-2xl"></span>
+            <div class="relative z-10 text-center">
+                <div class="icon-circle">
+                    <i class="fas fa-book-open"></i>
+                </div>
+                <h3 class="card-title">Comprehensive Legal Knowledge</h3>
+                <p class="card-text">
+                    In-depth understanding of laws and regulations
+                </p>
+            </div>
+        </div>
+        <!-- CARD -->
+        <div class="reveal group bg-white/70 backdrop-blur-xl border border-slate-200
+                    rounded-2xl p-8 shadow-md transition-all duration-500
+                    hover:-translate-y-4 hover:shadow-2xl hover:border-[#BFA46B] relative overflow-hidden">
+            <span class="absolute inset-0 opacity-0 group-hover:opacity-100 transition
+                         bg-gradient-to-br from-[#BFA46B]/20 to-[#0f172a]/20 rounded-2xl"></span>
+            <div class="relative z-10 text-center">
+                <div class="icon-circle">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3 class="card-title">Ethical Legal Practices</h3>
+                <p class="card-text">
+                    Upholding integrity in all client interactions
+                </p>
+            </div>
+        </div>
+            <!-- CARD -->
+<div class="reveal group bg-white/70 backdrop-blur-xl border border-slate-200
+            rounded-2xl p-8 shadow-md transition-all duration-500
+            hover:-translate-y-4 hover:shadow-2xl hover:border-[#BFA46B] relative overflow-hidden">
+
+  <span class="absolute inset-0 opacity-0 group-hover:opacity-100 transition
+               bg-gradient-to-br from-[#BFA46B]/20 to-[#0f172a]/20 rounded-2xl"></span>
+
+  <div class="relative z-10 text-center">
+    <div class="icon-circle">
+      <i class="fas fa-video"></i>
+    </div>
+    <h3 class="card-title">Flexible Consultation Options</h3>
+    <p class="card-text">
+      Convenient in-person and online consultations as per client preference
+    </p>
+  </div>
+</div>
+<!-- CARD -->
+<div class="reveal group bg-white/70 backdrop-blur-xl border border-slate-200
+            rounded-2xl p-8 shadow-md transition-all duration-500
+            hover:-translate-y-4 hover:shadow-2xl hover:border-[#BFA46B] relative overflow-hidden">
+
+  <span class="absolute inset-0 opacity-0 group-hover:opacity-100 transition
+               bg-gradient-to-br from-[#BFA46B]/20 to-[#0f172a]/20 rounded-2xl"></span>
+
+  <div class="relative z-10 text-center">
+    <div class="icon-circle">
+      <i class="fas fa-indian-rupee-sign"></i>
+    </div>
+    <h3 class="card-title">Affordable Fee Structure</h3>
+    <p class="card-text">
+      Transparent, reasonable, and ethically structured legal fees
+    </p>
+  </div>
+</div>
+<!-- card -->
+
+
+<div class="reveal group bg-white/70 backdrop-blur-xl border border-slate-200
+            rounded-2xl p-8 shadow-md transition-all duration-500
+            hover:-translate-y-4 hover:shadow-2xl hover:border-[#BFA46B] relative overflow-hidden">
+
+  <span class="absolute inset-0 opacity-0 group-hover:opacity-100 transition
+               bg-gradient-to-br from-[#BFA46B]/20 to-[#0f172a]/20 rounded-2xl"></span>
+
+  <div class="relative z-10 text-center">
+    <div class="icon-circle">
+      <i class="fas fa-clock"></i>
+    </div>
+    <h3 class="card-title">Quick Response Time</h3>
+    <p class="card-text">
+      Prompt attention to urgent legal matters and client queries
+    </p>
+  </div>
+</div>
+
+    </div> 
+  </div>
+</section>
+
 
         <!-- 6. Our Commitment Section (Attractive cards with icons and hover) -->
-        <section class="py-12">
-            <h2 class="text-3xl font-bold text-center mb-8">Our Commitment</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-                <div class="bg-navy text-white p-6 rounded-lg shadow-md hover:shadow-xl hover:bg-gold hover:text-navy transition-all">
-                    <i class="fas fa-star text-4xl mb-4"></i>
-                    <p class="text-lg">Professional excellence in legal representation</p>
-                </div>
-                <div class="bg-navy text-white p-6 rounded-lg shadow-md hover:shadow-xl hover:bg-gold hover:text-navy transition-all">
-                    <i class="fas fa-clock text-4xl mb-4"></i>
-                    <p class="text-lg">Timely and effective resolution of legal matters</p>
-                </div>
-                <div class="bg-navy text-white p-6 rounded-lg shadow-md hover:shadow-xl hover:bg-gold hover:text-navy transition-all">
-                    <i class="fas fa-lock text-4xl mb-4"></i>
-                    <p class="text-lg">Confidentiality and trust in client relationships</p>
-                </div>
-                <div class="bg-navy text-white p-6 rounded-lg shadow-md hover:shadow-xl hover:bg-gold hover:text-navy transition-all">
-                    <i class="fas fa-book text-4xl mb-4"></i>
-                    <p class="text-lg">Continuous legal research and updated knowledge</p>
-                </div>
-                <div class="bg-navy text-white p-6 rounded-lg shadow-md hover:shadow-xl hover:bg-gold hover:text-navy transition-all">
-                    <i class="fas fa-chess text-4xl mb-4"></i>
-                    <p class="text-lg">Strategic approach to complex legal challenges</p>
+<section class="py-24 bg-[#0f172a] relative overflow-hidden">
+    <div class="absolute top-0 left-1/4 w-64 h-64 bg-gold/10 blur-[120px] rounded-full"></div>
+    <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-gold/5 blur-[150px] rounded-full"></div>
+
+    <div class="max-w-6xl mx-auto px-6 relative">
+        <div class="text-center mb-20">
+            <span class="text-gold font-black uppercase tracking-[0.4em] text-[10px] mb-3 block">Unwavering Integrity</span>
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 font-serif tracking-tight">Our <span class="italic text-gold">Commitment</span></h2>
+            <div class="w-20 h-[1px] bg-gradient-to-r from-transparent via-gold to-transparent mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="group relative p-8 rounded-[2rem] bg-navy/40 border border-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:border-gold/30">
+                <div class="absolute inset-0 bg-gradient-to-br from-gold/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[2rem]"></div>
+                
+                <div class="relative z-10">
+                    <div class="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center mb-8 transition-all duration-500 group-hover:bg-gold group-hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                        <i class="fas fa-star text-gold group-hover:text-navy text-2xl transition-colors"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-xl mb-3 tracking-wide">Professional Excellence</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm">Providing superior legal representation with meticulous attention to every detail of your case.</p>
                 </div>
             </div>
-        </section>
+
+            <div class="group relative p-8 rounded-[2rem] bg-navy/40 border border-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:border-gold/30">
+                <div class="absolute inset-0 bg-gradient-to-br from-gold/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[2rem]"></div>
+                
+                <div class="relative z-10">
+                    <div class="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center mb-8 transition-all duration-500 group-hover:bg-gold group-hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                        <i class="fas fa-clock text-gold group-hover:text-navy text-2xl transition-colors"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-xl mb-3 tracking-wide">Effective Resolution</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm">Dedicated to the timely and efficient resolution of legal matters without compromising on quality.</p>
+                </div>
+            </div>
+
+            <div class="group relative p-8 rounded-[2rem] bg-navy/40 border border-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:border-gold/30">
+                <div class="absolute inset-0 bg-gradient-to-br from-gold/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[2rem]"></div>
+                
+                <div class="relative z-10">
+                    <div class="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center mb-8 transition-all duration-500 group-hover:bg-gold group-hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                        <i class="fas fa-lock text-gold group-hover:text-navy text-2xl transition-colors"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-xl mb-3 tracking-wide">Absolute Privacy</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm">Unwavering confidentiality and trust are the cornerstones of our relationship with every client.</p>
+                </div>
+            </div>
+
+            <div class="group relative p-8 rounded-[2rem] bg-navy/40 border border-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:border-gold/30 lg:translate-x-1/2">
+                <div class="absolute inset-0 bg-gradient-to-br from-gold/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[2rem]"></div>
+                
+                <div class="relative z-10">
+                    <div class="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center mb-8 transition-all duration-500 group-hover:bg-gold group-hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                        <i class="fas fa-book text-gold group-hover:text-navy text-2xl transition-colors"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-xl mb-3 tracking-wide">Legal Intelligence</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm">Rigorous research and continuous learning to ensure we remain at the forefront of legal updates.</p>
+                </div>
+            </div>
+
+            <div class="group relative p-8 rounded-[2rem] bg-navy/40 border border-white/5 backdrop-blur-sm transition-all duration-500 hover:-translate-y-3 hover:border-gold/30 lg:translate-x-1/2">
+                <div class="absolute inset-0 bg-gradient-to-br from-gold/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[2rem]"></div>
+                
+                <div class="relative z-10">
+                    <div class="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center mb-8 transition-all duration-500 group-hover:bg-gold group-hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">
+                        <i class="fas fa-chess text-gold group-hover:text-navy text-2xl transition-colors"></i>
+                    </div>
+                    <h3 class="text-white font-bold text-xl mb-3 tracking-wide">Strategic Advocacy</h3>
+                    <p class="text-slate-400 leading-relaxed text-sm">A calculated and strategic approach to overcoming the most complex legal challenges.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
 
 <!-- NEW: Client Testimonials Section -->
         <section class="py-16 bg-gray-50">
@@ -360,38 +794,118 @@
 
 
         <!-- 7. Office Locations & Contact Information (Cards with icons and hover) -->
-        <section class="py-12 bg-gray-100">
-            <h2 class="text-3xl font-bold text-center mb-8">Office Locations & Contact Information</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow">
-                    <h3 class="text-2xl font-semibold mb-4 text-gold"><i class="fas fa-building mr-2"></i>Primary Office</h3>
-                    <p class="text-lg">R K Khinchi & Legal Associates<br>
-                    2nd Floor, Muskan Residency<br>
-                    Opposite HDFC Bank, Chitrakoot Scheme<br>
-                    Chitrakoot Road, Vaishali Nagar<br>
-                    Jaipur – 302021, Rajasthan</p>
-                </div>
-                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition-shadow">
-                    <h3 class="text-2xl font-semibold mb-4 text-gold"><i class="fas fa-building mr-2"></i>Branch Office</h3>
-                    <p class="text-lg">R K Khinchi & Legal Associates<br>
-                    Office No. 3, Kalwar Road<br>
-                    In front of Kardhani Police Station<br>
-                    Jhotwara, Jaipur<br>
-                    Rajasthan – 302012</p>
-                </div>
-            </div>
-            <div class="mt-8 text-center">
-                <p class="text-lg mb-4"><i class="fas fa-phone text-gold mr-2"></i><strong>Mobile:</strong> +91 88244 50020</p>
-                <p class="text-lg mb-4"><i class="fas fa-envelope text-gold mr-2"></i><strong>Email:</strong> advocate.rohit3087@gmail.com</p>
-                <p class="text-lg mb-4"><i class="fas fa-clock text-gold mr-2"></i><strong>Working Hours:</strong> 7:00 AM to 10:00 PM (Flexible hours available for urgent matters)</p>
-                <h3 class="text-2xl font-semibold mt-8 mb-4">Consultation Modes</h3>
-                <div class="flex justify-center gap-8">
-                    <p><i class="fas fa-user text-gold text-2xl"></i><br>In-Person</p>
-                    <p><i class="fas fa-video text-gold text-2xl"></i><br>Online</p>
-                    <p><i class="fas fa-exclamation-triangle text-gold text-2xl"></i><br>Emergency</p>
-                </div>
-            </div>
-        </section>
+       <!-- OFFICE LOCATIONS & CONTACT -->
+<section class="relative py-24 bg-gradient-to-b from-slate-50 to-slate-100 overflow-hidden">
+
+  <!-- Subtle Legal Watermark -->
+  <div class="absolute inset-0 flex justify-center items-center pointer-events-none">
+    <span class="text-[220px] font-bold text-slate-200/30 select-none">⚖️</span>
+  </div>
+
+  <div class="relative z-10 max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-20">
+      <h2 class="text-4xl md:text-5xl font-bold text-[#BFA46B] tracking-wide">
+        Office Locations & Contact Information
+      </h2>
+
+      <!-- Animated Gold Divider -->
+      <div class="flex justify-center mt-6">
+        <span class="gold-divider"></span>
+      </div>
+
+      <p class="mt-6 text-slate-600 max-w-3xl mx-auto">
+        Accessible legal support through strategically located offices and flexible consultation options
+      </p>
+    </div>
+
+    <!-- Office Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-6xl mx-auto mb-20">
+
+      <!-- Primary Office -->
+      <div class="reveal office-card">
+        <div class="office-icon">
+          <i class="fas fa-building"></i>
+        </div>
+        <h3 class="office-title">Primary Office</h3>
+        <p class="office-text">
+          <strong>R K Khinchi & Legal Associates</strong><br>
+          2nd Floor, Muskan Residency<br>
+          Opposite HDFC Bank, Chitrakoot Scheme<br>
+          Chitrakoot Road, Vaishali Nagar<br>
+          Jaipur – 302021, Rajasthan
+        </p>
+      </div>
+
+      <!-- Branch Office -->
+      <div class="reveal office-card">
+        <div class="office-icon">
+          <i class="fas fa-building"></i>
+        </div>
+        <h3 class="office-title">Branch Office</h3>
+        <p class="office-text">
+          <strong>R K Khinchi & Legal Associates</strong><br>
+          Office No. 3, Kalwar Road<br>
+          In front of Kardhani Police Station<br>
+          Jhotwara, Jaipur<br>
+          Rajasthan – 302012
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Contact Info -->
+    <div class="reveal max-w-4xl mx-auto text-center mb-20">
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <p><strong>Mobile</strong><br>+91 88244 50020</p>
+        </div>
+
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <p><strong>Email</strong><br>advocate.rohit3087@gmail.com</p>
+        </div>
+
+        <div class="contact-item">
+          <i class="fas fa-clock"></i>
+          <p><strong>Working Hours</strong><br>
+            7:00 AM – 10:00 PM<br>
+            <span class="text-sm">(Flexible for urgent matters)</span>
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Consultation Modes -->
+    <div class="reveal text-center">
+      <h3 class="text-3xl font-semibold text-slate-900 mb-10">
+        Consultation Modes
+      </h3>
+
+      <div class="flex flex-wrap justify-center gap-10">
+        <div class="consult-card">
+          <i class="fas fa-user"></i>
+          <p>In-Person</p>
+        </div>
+        <div class="consult-card">
+          <i class="fas fa-video"></i>
+          <p>Online</p>
+        </div>
+        <div class="consult-card">
+          <i class="fas fa-exclamation-triangle"></i>
+          <p>Emergency</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 
         <!-- 8. Client Engagement Process Section (With illustrative image) -->
         <section class="py-12">
@@ -536,8 +1050,8 @@
             <div>
                 <h3 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Navigation</h3>
                 <ul class="space-y-3 text-sm">
-                    <li><a href="/frontend/indexMain.html" class="hover:text-blue-400 transition-colors">Home</a></li>
-                    <li><a href="/frontend/aboutus.html" class="hover:text-blue-400 transition-colors">About Us</a></li>
+                    <li><a href="/" class="hover:text-blue-400 transition-colors">Home</a></li>
+                    <li><a href="/aboutus.html" class="hover:text-blue-400 transition-colors">About Us</a></li>
                     <li><a href="/frontend/service.html" class="hover:text-blue-400 transition-colors">Services</a></li>
                     <li><a href="/frontend/mediaNews.html" class="hover:text-blue-400 transition-colors">Media & Newsletter</a></li>
                     <li><a href="/frontend/contact.html" class="hover:text-blue-400 transition-colors">Contact Us</a></li>
@@ -585,6 +1099,25 @@
     menuBtn.addEventListener('click', () => {
         mobileMenu.classList.toggle('hidden');
     });
+
+
+  
+  const cards = document.querySelectorAll(".reveal");
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){
+        entry.target.classList.add("opacity-100","translate-y-0");
+      }
+    });
+  }, { threshold: 0.15 });
+
+  cards.forEach(card => {
+    card.classList.add("opacity-0","translate-y-12","transition","duration-700");
+    observer.observe(card);
+  });
+
+
 
     </script>
 </body>

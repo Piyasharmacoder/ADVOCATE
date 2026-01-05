@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advocate Rohit Khinchi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Cormorant+Garamond:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome CDN ऐड किया (Icons के लिए जरूरी) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #FDFCF8; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .gold { color: #BFA46B; }
+        .bg-gold { background-color: #BFA46B; }
+        .text-gold { color: #BFA46B; }
+
+
+/* header  Navigation Links */
+.nav-link {
+            position: relative;
+            font-size: 14px;
+            font-weight: 500;
+            color: #4b5563;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #BFA46B;
+            transform: translateY(-3px);
+        }
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background: #BFA46B;
+            transition: width 0.4s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Mobile Links */
+        .mobile-link {
+            display: block;
+            font-size: 16px;
+            font-weight: 500;
+            color: #1f2937;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+            transition: color 0.3s ease, padding-left 0.3s ease;
+        }
+        .mobile-link:hover {
+            color: #BFA46B;
+            padding-left: 8px;
+        }
+
+        /* Button Hover */
+        .cta-btn {
+           transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-btn:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 20px 30px -10px rgba(191, 164, 107, 0.4);
+        }
+/* header Navigation Links end  */
+
+
+       /* Smooth Image Transitions & Ken Burns Effect */ 
+        .slide-container {
+            position: absolute; inset: 0; opacity: 0;
+            transition: opacity 1.5s ease-in-out;
+            z-index: 0;
+            overflow: hidden;
+        }
+        
+        .slide-image {
+            width: 100%; height: 100%;
+            object-fit: cover;
+            transform: scale(1);
+            transition: transform 6s ease-out; /* The Zoom Effect */
+        }
+
+        .slide-container.active { opacity: 1; z-index: 1; }
+        .slide-container.active .slide-image { transform: scale(1.1); }
+
+        /* Text Reveal Animations */
+        .animate-fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        
+        .delay-100 { animation-delay: 0.2s; }
+        .delay-200 { animation-delay: 0.4s; }
+        .delay-300 { animation-delay: 0.6s; }
+
+        @keyframes fadeUp {
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Gold Gradient Button Hover */
+        .btn-gold {
+            background: linear-gradient(90deg, #D4AF37 0%, #C5A028 100%);
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* hero section css end  */
+
+
+        .count { font-family: 'Cormorant Garamond', serif; }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+.timeline-line {
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 1.2s ease;
+}
+
+.timeline-line.draw {
+  transform: scaleY(1);
+}
+
+        
+    </style>
+</head>
+<body class="text-gray-900">
+
+   <!-- Premium Responsive Header -->
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 hover:shadow-xl">
+    <div class="bg-white/95 backdrop-blur-2xl border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between">
+                <div class="flex items-center gap-4 cursor-pointer">
+                    <div class="w-12 h-12 rounded-full bg-gradient-to-br from-gray-900 to-gray-700 flex items-center justify-center shadow-lg logo-circle transition-all">
+                        <span class="text-white text-2xl font-bold">R</span>
+                    </div>
+                    <div class="leading-tight">
+                        <p class="text-xl sm:text-2xl font-bold text-gray-900">Advocate Rohit Khinchi</p>
+                        <p class="hidden sm:block text-sm tracking-wide text-gray-500 uppercase">Premium Legal Consultant</p>
+                    </div>
+                </div>
+                <nav class="hidden lg:flex items-center gap-12">
+                    <a href="/" class="nav-link">Home</a>
+                    <a href="/aboutus.html" class="nav-link">About</a>
+                    <a href="/service.html" class="nav-link">Services</a>
+                    <a href="/awardAchivement.html" class="nav-link">Awards</a>
+                    <a href="/mediaNews.html" class="nav-link">Media</a>
+                    <a href="/contact.html" class="nav-link">Contact</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <a href="#consultation" class="hidden md:inline-flex items-center px-7 py-3 rounded-full text-sm font-bold bg-gradient-to-r from-amber-500 to-yellow-600 text-gray-900 shadow-lg cta-btn">
+                        Book Consultation
+                    </a>
+                    <button id="menuBtn" class="lg:hidden inline-flex items-center justify-center w-12 h-12 rounded-full border-2 border-gray-300 text-gray-700 hover:bg-gold hover:text-white hover:border-gold transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="mobileMenu" class="lg:hidden hidden bg-white/98 backdrop-blur-2xl border-b border-gray-200 shadow-2xl">
+        <nav class="px-8 py-8 space-y-2">
+            <a href="/" class="mobile-link">Home</a>
+            <a href="/aboutus.html" class="mobile-link">About Us</a>
+            <a href="/service.html" class="mobile-link">Services</a>
+            <a href="/awardAchivement.html" class="mobile-link">Awards & Achievements</a>
+            <a href="/mediaNews.html" class="mobile-link">Media & Newsletter</a>
+            <a href="/contact.html" class="mobile-link">Contact</a>
+            <a href="#consultation" class="mt-6 inline-flex w-full justify-center px-7 py-4 rounded-full text-base font-bold bg-gradient-to-r from-amber-500 to-yellow-600 text-gray-900 shadow-lg cta-btn">
+                Book Consultation
+            </a>
+        </nav>
+    </div>
+</header>
+
+    <!-- Hero Section - Exact Match -->
+     <section class="relative w-full h-[100dvh] min-h-[600px] overflow-hidden">
+        
+        <div id="slider-wrapper" class="absolute inset-0 bg-black">
+            <div class="slide-container active">
+                <img src="https://i.pinimg.com/736x/3c/15/38/3c153870342213bba938f995f3b5a7bf.jpg" 
+                     alt="Law library and legal scales representing justice" 
+                     class="slide-image">
+            </div>
+            <div class="slide-container">
+                <img src="https://i.pinimg.com/736x/8a/0c/2e/8a0c2eaf9af3b9f6635aa01ab26b9d61.jpg" 
+                     alt="Advocate Rohit Khinchi office environment" 
+                     class="slide-image">
+            </div>
+            <div class="slide-container">
+                <img src="https://i.pinimg.com/736x/da/34/5d/da345d9fa1611e473d6c8c23c7c2754a.jpg" 
+                     alt="Legal consultation session" 
+                     class="slide-image">
+            </div>
+            <div class="slide-container">
+                <img src="https://i.pinimg.com/736x/74/4d/e0/744de0a8802410298fd5a3e37f0ab4d4.jpg" 
+                     alt="Gavel and court documents" 
+                     class="slide-image">
+            </div>
+        </div>
+
+        <div class="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 to-transparent z-10"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/30 z-10"></div>
+
+        <div class="relative z-20 h-full flex flex-col justify-center px-6 md:px-16 lg:px-24 max-w-7xl mx-auto text-white">
+            
+            <div class="animate-fade-up w-fit mb-4">
+                <span class="px-3 py-1 border border-amber-500/50 rounded-full bg-amber-500/10 text-amber-400 text-xs md:text-sm font-semibold tracking-wider uppercase backdrop-blur-sm">
+                    Top Rated Legal Counsel
+                </span>
+            </div>
+
+            <h1 class="animate-fade-up delay-100 text-5xl md:text-6xl lg:text-7xl font-bold leading-tight tracking-tight">
+                Advocate <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-slate-300">
+                    Rohit Khinchi
+                </span>
+            </h1>
+
+            <h2 class="animate-fade-up delay-200 mt-4 text-xl md:text-2xl text-amber-400 font-medium">
+                Criminal, Matrimonial & Civil Law Expert
+            </h2>
+
+            <div class="animate-fade-up delay-200 flex items-center gap-3 mt-2 text-slate-300 text-sm md:text-base">
+                <span class="flex items-center gap-1">
+                    <svg class="w-4 h-4 text-amber-500" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    7+ Years Experience
+                </span>
+                <span class="w-1 h-1 bg-slate-500 rounded-full"></span>
+                <span>Rajasthan High Court</span>
+            </div>
+
+            <p class="animate-fade-up delay-300 mt-6 text-base md:text-lg text-slate-300 max-w-xl leading-relaxed font-light border-l-2 border-amber-500/50 pl-4">
+                Providing strategic, result-oriented legal solutions with integrity, confidentiality, and client-first commitment. Trusted representation across District and Family Courts.
+            </p>
+
+            <div class="animate-fade-up delay-300 mt-10 flex flex-col sm:flex-row gap-4">
+                <a href="#consultation" class="btn-gold text-slate-900 px-8 py-4 rounded-md text-base md:text-lg font-bold shadow-lg text-center flex items-center justify-center gap-2 group">
+                    Book Consultation
+                    <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+                
+                <a href="#services" class="px-8 py-4 rounded-md text-base md:text-lg font-medium text-white border border-white/20 hover:bg-white/10 transition backdrop-blur-sm text-center">
+                    View Practice Areas
+                </a>
+            </div>
+
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20 animate-bounce hidden md:block">
+            <svg class="w-6 h-6 text-white/50" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+
+    </section>
+
+<!-- 24/7 Support Badge - Premium Version -->
+<div class="relative -mt-16 z-20 flex justify-center px-4">
+    <div
+        class="group flex items-center gap-5
+               bg-white/90 backdrop-blur-xl
+               rounded-full
+               px-10 py-5
+               border border-gray-200
+               shadow-[0_20px_50px_rgba(0,0,0,0.12)]
+               transition-all duration-500 ease-out
+               hover:shadow-[0_30px_80px_rgba(191,164,107,0.35)]
+               hover:-translate-y-1">
+
+        <!-- Left Icon -->
+      <div
+    class="flex items-center justify-center
+           w-14 h-14 rounded-full
+           bg-[#BFA46B]
+           text-white text-xl font-bold
+           shadow-lg
+           transition-transform duration-500
+           group-hover:scale-110">
+    24/7
+</div>
+
+
+        <!-- Text -->
+        <div class="leading-tight">
+            <p class="text-sm text-gray-500 tracking-wide uppercase">
+                Service Available
+            </p>
+            <p
+                class="text-lg font-semibold text-gray-900
+                       transition-colors duration-300
+                       group-hover:text-amber-600">
+                Anytime, Anywhere
+            </p>
+        </div>
+
+        <!-- Subtle Glow Ring -->
+        <span
+            class="absolute inset-0 rounded-full
+                   opacity-0
+                   group-hover:opacity-100
+                   transition-opacity duration-500
+                   bg-gradient-to-r from-transparent via-amber-200/30 to-transparent
+                   blur-xl -z-10">
+        </span>
+    </div>
+</div>
+
+<!-- Experience & Expertise Section -->
+<section class="py-24 bg-white relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Section Heading -->
+        <div class="text-center max-w-3xl mx-auto mb-20">
+            <h2 class="text-4xl md:text-5xl font-bold text-gold mb-6">
+                Proven Legal Experience & Expertise
+            </h2>
+            <p class="text-lg text-gray-600 leading-relaxed">
+                Delivering strategic, ethical, and result-oriented legal solutions with a
+                strong commitment to justice, transparency, and client satisfaction.
+            </p>
+        </div>
+
+        <!-- Content Grid -->
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+
+            <!-- Left Image -->
+            <div class="relative group flex justify-center">
+                <div
+                    class="absolute inset-0
+                           bg-gradient-to-br from-amber-100/40 to-transparent
+                           rounded-2xl blur-2xl
+                           opacity-0 group-hover:opacity-100
+                           transition duration-700">
+                </div>
+
+                <img
+                    src="https://i.pinimg.com/736x/df/4e/c1/df4ec1d6ee6847b1d021113888fa2668.jpg"
+                    alt="Symbol of Justice and Law"
+                    class="relative w-[620px] max-w-full
+                           rounded-2xl
+                           shadow-2xl
+                           transition-transform duration-700
+                           group-hover:-translate-y-2">
+            </div>
+
+            <!-- Right Content -->
+            <div>
+
+                <!-- Description -->
+                <p class="text-lg text-gray-700 leading-relaxed mb-12">
+                    With years of hands-on courtroom experience, Advocate Rohit Khinchi
+                    provides comprehensive legal services across criminal, matrimonial,
+                    and civil law. Every case is handled with precision, confidentiality,
+                    and a strong focus on achieving the best possible outcome for clients.
+                </p>
+
+                <!-- Stats -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 mb-14">
+
+                    <div
+                        class="text-center p-6 rounded-2xl
+                               bg-gray-50
+                               border border-gray-200
+                               shadow-sm
+                               transition-all duration-500
+                               hover:shadow-xl hover:-translate-y-1">
+<div class="text-5xl font-bold text-gold mb-2 count" data-target="200">0</div>
+                        <p class="text-gray-600 text-sm tracking-wide uppercase">
+                            Cases Resolved
+                        </p>
+                    </div>
+
+                    <div
+                        class="text-center p-6 rounded-2xl
+                               bg-gray-50
+                               border border-gray-200
+                               shadow-sm
+                               transition-all duration-500
+                               hover:shadow-xl hover:-translate-y-1">
+<div class="text-5xl font-bold text-gold mb-2 count" data-target="65">0</div>
+                        <p class="text-gray-600 text-sm tracking-wide uppercase">
+                            Success Rate
+                        </p>
+                    </div>
+
+                    <div
+                        class="text-center p-6 rounded-2xl
+                               bg-gray-50
+                               border border-gray-200
+                               shadow-sm
+                               transition-all duration-500
+                               hover:shadow-xl hover:-translate-y-1">
+<div class="text-5xl font-bold text-gold mb-2 count" data-target="90">0</div>
+                        <p class="text-gray-600 text-sm tracking-wide uppercase">
+                            Client Satisfaction
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- Right Image -->
+                <div class="relative group">
+                    <div
+                        class="absolute inset-0
+                               bg-gradient-to-tr from-amber-200/30 to-transparent
+                               rounded-2xl blur-2xl
+                               opacity-0 group-hover:opacity-100
+                               transition duration-700">
+                    </div>
+
+                   <img
+  src="https://i.pinimg.com/736x/ef/cc/11/efcc11958b12675058e7c482c49da09f.jpg"
+  alt="Professional Legal Team"
+  class="relative w-full rounded-2xl
+         mix-blend-multiply
+         bg-transparent
+         shadow-2xl"
+/>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Case Highlights – Premium Slider -->
+<section class="py-24 bg-gray-50 relative overflow-hidden">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-16">
+      <h3 class="text-3xl md:text-4xl font-bold text-gold mb-4">
+        Case Highlights
+      </h3>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        A glimpse of successfully handled cases across criminal, matrimonial,
+        and civil litigation with a client-first approach.
+      </p>
+    </div>
+
+    <!-- Slider Wrapper -->
+    <div class="relative">
+
+      <!-- Slider Track -->
+      <div
+        id="caseSlider"
+        class="flex gap-6 transition-transform duration-700 ease-out">
+
+        <!-- Slide Card -->
+        <div
+          class="min-w-[85%] sm:min-w-[60%] lg:min-w-[32%]
+                 group">
+          <div
+            class="h-full p-8 bg-white rounded-2xl
+                   border border-gray-200
+                   shadow-sm
+                   transition-all duration-500
+                   group-hover:shadow-2xl
+                   group-hover:-translate-y-2">
+
+            <span
+              class="inline-block mb-4
+                     px-4 py-1 text-xs font-semibold
+                     text-gold border border-gold/30
+                     rounded-full">
+              Criminal Law
+            </span>
+
+            <h4 class="text-lg font-semibold mb-3 text-gray-900">
+              Criminal Defense
+            </h4>
+
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Successfully secured bail and acquittal in complex criminal cases
+              through strategic representation and strong courtroom advocacy.
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide Card -->
+        <div
+          class="min-w-[85%] sm:min-w-[60%] lg:min-w-[32%]
+                 group">
+          <div
+            class="h-full p-8 bg-white rounded-2xl
+                   border border-gray-200
+                   shadow-sm
+                   transition-all duration-500
+                   group-hover:shadow-2xl
+                   group-hover:-translate-y-2">
+
+            <span
+              class="inline-block mb-4
+                     px-4 py-1 text-xs font-semibold
+                     text-gold border border-gold/30
+                     rounded-full">
+              Matrimonial Law
+            </span>
+
+            <h4 class="text-lg font-semibold mb-3 text-gray-900">
+              Matrimonial Settlement
+            </h4>
+
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Achieved amicable divorce settlement with fair maintenance,
+              custody arrangements, and minimal emotional stress.
+            </p>
+          </div>
+        </div>
+
+        <!-- Slide Card -->
+        <div
+          class="min-w-[85%] sm:min-w-[60%] lg:min-w-[32%]
+                 group">
+          <div
+            class="h-full p-8 bg-white rounded-2xl
+                   border border-gray-200
+                   shadow-sm
+                   transition-all duration-500
+                   group-hover:shadow-2xl
+                   group-hover:-translate-y-2">
+
+            <span
+              class="inline-block mb-4
+                     px-4 py-1 text-xs font-semibold
+                     text-gold border border-gold/30
+                     rounded-full">
+              Civil Litigation
+            </span>
+
+            <h4 class="text-lg font-semibold mb-3 text-gray-900">
+              Property Dispute Resolution
+            </h4>
+
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Successfully resolved property ownership dispute in favor of
+              the client through effective legal strategy and documentation.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Navigation Arrows -->
+      <div class="hidden md:flex justify-end gap-3 mt-10">
+        <button
+          id="casePrev"
+          class="w-11 h-11 rounded-full
+                 border border-gray-300
+                 flex items-center justify-center
+                 text-gray-600
+                 hover:bg-gold hover:text-white
+                 transition">
+          ‹
+        </button>
+        <button
+          id="caseNext"
+          class="w-11 h-11 rounded-full
+                 border border-gray-300
+                 flex items-center justify-center
+                 text-gray-600
+                 hover:bg-gold hover:text-white
+                 transition">
+          ›
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Professional Journey  section-->
+<section class="py-24 bg-white relative overflow-hidden">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-20">
+      <h3 class="text-3xl md:text-4xl font-bold text-gold mb-4">
+        Professional Journey
+      </h3>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        A career journey shaped by courtroom experience, legal excellence,
+        and a strong commitment to justice.
+      </p>
+    </div>
+
+    <!-- Timeline Wrapper -->
+    <div class="relative">
+
+      <!-- Vertical Line -->
+      <div class=" timeline-line absolute left-5 md:left-1/2 top-0 h-full w-px bg-[#F3B923]/30"></div>
+
+      <!-- Item 1 -->
+      <div class="group relative flex flex-col md:flex-row items-start md:items-center mb-16 reveal">
+        <!-- Icon -->
+        <div
+          class="z-10 w-11 h-11 rounded-full
+                 bg-[#F3B923]
+                 flex items-center justify-center
+                 shadow-lg
+                 transition-transform duration-500
+                 group-hover:scale-110
+                 md:ml-[-22px]">
+          <!-- Justice SVG -->
+          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              d="M12 3v18M4 7h16M7 7l-3 6a3 3 0 006 0L7 7zm13 0l-3 6a3 3 0 006 0l-3-6z"/>
+          </svg>
+        </div>
+
+        <!-- Content -->
+        <div
+          class="mt-6 md:mt-0 md:ml-12
+                 max-w-xl
+                 bg-gray-50
+                 border border-gray-200
+                 rounded-2xl
+                 p-6
+                 shadow-sm
+                 transition-all duration-500
+                 group-hover:shadow-xl group-hover:-translate-y-1">
+          <span class="text-sm font-semibold text-[#F3B923]">
+            2018
+          </span>
+          <h4 class="text-lg font-semibold text-gray-900 mt-1">
+            Started Legal Practice
+          </h4>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Began independent legal practice with a strong focus on criminal
+            litigation and courtroom advocacy.
+          </p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="group relative flex flex-col md:flex-row-reverse items-start md:items-center mb-16 reveal">
+        <div
+          class="z-10 w-11 h-11 rounded-full
+                 bg-[#F3B923]
+                 flex items-center justify-center
+                 shadow-lg
+                 transition-transform duration-500
+                 group-hover:scale-110
+                 md:mr-[-22px]">
+          <!-- Law Book SVG -->
+          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              d="M4 5a2 2 0 012-2h11v18H6a2 2 0 01-2-2V5z"/>
+          </svg>
+        </div>
+
+        <div
+          class="mt-6 md:mt-0 md:mr-12
+                 max-w-xl
+                 bg-gray-50
+                 border border-gray-200
+                 rounded-2xl
+                 p-6
+                 shadow-sm
+                 transition-all duration-500
+                 group-hover:shadow-xl group-hover:-translate-y-1
+                 text-left md:text-right">
+          <span class="text-sm font-semibold text-[#F3B923]">
+            2021
+          </span>
+          <h4 class="text-lg font-semibold text-gray-900 mt-1">
+            Practice Expansion
+          </h4>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Expanded professional services to include matrimonial and civil
+            litigation, serving a broader client base.
+          </p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="group relative flex flex-col md:flex-row items-start md:items-center reveal">
+        <div
+          class="z-10 w-11 h-11 rounded-full
+                 bg-[#F3B923]
+                 flex items-center justify-center
+                 shadow-lg
+                 transition-transform duration-500
+                 group-hover:scale-110
+                 md:ml-[-22px]">
+          <!-- Trophy SVG -->
+          <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              d="M8 21h8M12 17v4M7 4h10v4a5 5 0 01-10 0V4z"/>
+          </svg>
+        </div>
+
+        <div
+          class="mt-6 md:mt-0 md:ml-12
+                 max-w-xl
+                 bg-gray-50
+                 border border-gray-200
+                 rounded-2xl
+                 p-6
+                 shadow-sm
+                 transition-all duration-500
+                 group-hover:shadow-xl group-hover:-translate-y-1">
+          <span class="text-sm font-semibold text-[#F3B923]">
+            2025
+          </span>
+          <h4 class="text-lg font-semibold text-gray-900 mt-1">
+            7+ Years of Courtroom Excellence
+          </h4>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">
+            Recognized for consistent results, ethical advocacy, and trusted
+            representation across multiple courts.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Practice Areas Section -->
+<section class="py-24 relative overflow-hidden" style="background-color: rgba(191, 164, 107, 0.1);">
+  <div class="max-w-6xl mx-auto px-6">
+    <h3 class="text-4xl font-extrabold  text-gold  text-center mb-16">
+      Law Practice Areas
+    </h3>
+<p class="text-lg text-center max-w-3xl mx-auto mb-16 text-gray-700 transition duration-300 hover:text-yellow-800 hover:font-semibold">
+        Providing reliable legal representation across criminal, matrimonial,family, and civil matters with professional integrity and strategic guidance.
+</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div class="group bg-white rounded-3xl overflow-hidden shadow-lg transition duration-500 ease-in-out hover:shadow-2xl hover:scale-[1.03]">
+        <div class="h-48 w-full overflow-hidden">
+          <img src="https://i.pinimg.com/736x/e1/61/b8/e161b8dc3c0e6c1edd505382d6c60c66.jpg" alt="Criminal Law" class="w-full h-full object-cover transition duration-500 group-hover:opacity-90 group-hover:scale-105">
+        </div>
+        <div class="p-8">
+          <h4 class="text-xl font-bold text-gray-900 mb-3 border-b-2 border-transparent group-hover:border-yellow-600 transition duration-300">Criminal Law</h4>
+          <p class="text-sm text-gray-600 leading-relaxed">
+             We provide strong and strategic representation in criminal matters, including ,Bail matters, FIR quashing, Criminal Trials, Cheque bounce cases, Cyber crime, High Court appeals, and Defense strategy.
+          </p>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-3xl overflow-hidden shadow-lg transition duration-500 ease-in-out hover:shadow-2xl hover:scale-[1.03]">
+        <div class="h-48 w-full overflow-hidden">
+          <img src="https://i.pinimg.com/1200x/cd/79/70/cd79705760eff520baeb8133d3e58097.jpg" alt="Matrimonial & Family Law" class="w-full h-full object-cover transition duration-500 group-hover:opacity-90 group-hover:scale-105">
+        </div>
+        <div class="p-8">
+          <h4 class="text-xl font-bold text-gray-900 mb-3 border-b-2 border-transparent group-hover:border-yellow-600 transition duration-300">Matrimonial & Family Law</h4>
+          <p class="text-sm text-gray-600 leading-relaxed">
+           We offer sensitive and solution-oriented legal assistance in matrimonial and family disputes,Divorce (mutual & contested), domestic violence, child custody, maintenance, and family disputes.
+          </p>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-3xl overflow-hidden shadow-lg transition duration-500 ease-in-out hover:shadow-2xl hover:scale-[1.03]">
+        <div class="h-48 w-full overflow-hidden">
+          <img src="https://i.pinimg.com/1200x/73/5e/23/735e2394877be2ab8ef266cca1e58dfa.jpg" alt="Civil Litigation" class="w-full h-full object-cover transition duration-500 group-hover:opacity-90 group-hover:scale-105">
+        </div>
+        <div class="p-8">
+          <h4 class="text-xl font-bold text-gray-900 mb-3 border-b-2 border-transparent group-hover:border-yellow-600 transition duration-300">Civil Litigation</h4>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Our civil law practice covers a wide range of disputes such as Property disputes, recovery suits, injunctions, contract disputes, and general civil litigation.
+          </p>
+        </div>
+      </div>
+
+      <div class="group bg-white rounded-3xl overflow-hidden shadow-lg transition duration-500 ease-in-out hover:shadow-2xl hover:scale-[1.03]">
+        <div class="h-48 w-full overflow-hidden">
+          <img src="https://i.pinimg.com/1200x/d5/8f/45/d58f452cdab14e4915f34797c8f2cf55.jpg" alt="Property & Real Estate Law" class="w-full h-full object-cover transition duration-500 group-hover:opacity-90 group-hover:scale-105">
+        </div>
+        <div class="p-8">
+          <h4 class="text-xl font-bold text-gray-900 mb-3 border-b-2 border-transparent group-hover:border-yellow-600 transition duration-300">Property & Real Estate Law</h4>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            We provide comprehensive legal support in property and real estate matters, including title verification, property registration, builder-buyer disputes, land acquisition cases, and real estate litigation.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Courts of Practice Section -->
+<section class="py-24 bg-gradient-to-br from-gray-50 via-white to-gray-100 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdib3g9IjAgMCA0MCA0MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJyZ2JhKDIxNywyMjIsMjIyLC4yKSIgZmlsbC1vcGFjaXR5PSIuMiIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMjAgMjQuNTRsNS40Ni01LjQ2TDYgNS40NiA1LjQ2IDZsMTguNTggMTguNTgiLz48cGF0aCBkPSJNMTUuNDYgMjBMNDAgNDAuNTQgNDAuNTQgNDBWMC41NHoiLz48cGF0aCBkPSJNMCAwTDIwIDIwIDAgNDBIMCIvPjxwYXRoIGQ9Ik00MCAwSDIwTDUuNDYgMjQuNTRWNDBIMzkuNDYgMTUuNDZMNDAgMTUuNDYgMjQuNTQgMCA0MCAwWiIvPjwvZz48L3N2Zz4=');"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+
+        <h3 class="text-5xl md:text-6xl font-serif font-light text-gray-800 text-center mb-4 tracking-tighter">
+            Courts of Practice
+        </h3>
+        
+        <div class="flex justify-center mb-20">
+            <div class="h-1 w-24 bg-amber-600/70 rounded-full shadow-lg"></div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
+        
+            <div class="lg:col-span-2 group bg-white rounded-3xl p-10 shadow-2xl transition-all duration-700 ease-out hover:shadow-amber-500/30 hover:scale-[1.02] border border-gray-100 hover:border-amber-600/30">
+                <div class="flex items-start gap-6 mb-6">
+                    <div class="p-4 rounded-xl bg-amber-600/10 text-amber-700 text-3xl group-hover:bg-amber-600 group-hover:text-white transition duration-500 shadow-md flex-shrink-0 transform group-hover:rotate-6">
+                        ⚖️
+                    </div>
+                    <h4 class="font-sans font-semibold text-2xl text-gray-900 mt-1 leading-snug">
+                        Rajasthan High Court, Jaipur Bench
+                    </h4>
+                </div>
+                <p class="text-lg text-gray-600 leading-relaxed pl-16 border-l-2 border-amber-600/30 italic">
+                    Practicing before the Rajasthan High Court, Jaipur Bench with
+                    extensive experience in **appellate, original, and constitutional matters**, ensuring high-level legal advocacy and judicial review.
+                </p>
+            </div>
+
+            <div class="group bg-white rounded-3xl p-8 shadow-xl transition-all duration-500 ease-out hover:shadow-xl hover:scale-[1.01] border border-gray-100 hover:border-amber-600/30">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="p-3 rounded-xl bg-amber-600/10 text-amber-700 text-xl group-hover:bg-amber-600 group-hover:text-white transition duration-500 shadow-md">
+                        🏛️
+                    </div>
+                    <h4 class="font-sans font-medium text-xl text-gray-900">
+                        District Courts
+                    </h4>
+                </div>
+                <p class="text-base text-gray-600 leading-relaxed">
+                    Serving the District Courts of Jaipur, Hanumangarh, and Jaisalmer, specializing in all facets of **civil and criminal litigation**.
+                </p>
+            </div>
+
+            <div class="group bg-white rounded-3xl p-8 shadow-xl transition-all duration-500 ease-out hover:shadow-xl hover:scale-[1.01] border border-gray-100 hover:border-amber-600/30">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="p-3 rounded-xl bg-amber-600/10 text-amber-700 text-xl group-hover:bg-amber-600 group-hover:text-white transition duration-500 shadow-md">
+                        📜
+                    </div>
+                    <h4 class="font-sans font-medium text-xl text-gray-900">
+                        Session Courts
+                    </h4>
+                </div>
+                <p class="text-base text-gray-600 leading-relaxed">
+                    Expert representation in serious criminal trials, appeals, **bail applications**, and procedural hearings at the Session Court level.
+                </p>
+            </div>
+            
+            <div class="group bg-white rounded-3xl p-8 shadow-xl transition-all duration-500 ease-out hover:shadow-xl hover:scale-[1.01] border border-gray-100 hover:border-amber-600/30">
+                <div class="flex items-center gap-4 mb-4">
+                    <div class="p-3 rounded-xl bg-amber-600/10 text-amber-700 text-xl group-hover:bg-amber-600 group-hover:text-white transition duration-500 shadow-md">
+                        👨‍👩‍👧
+                    </div>
+                    <h4 class="font-sans font-medium text-xl text-gray-900">
+                        Family Courts
+                    </h4>
+                </div>
+                <p class="text-base text-gray-600 leading-relaxed">
+                    Dedicated practice in Family Courts for sensitive matters including **divorce, child custody, maintenance**, and domestic disputes.
+                </p>
+            </div>
+
+            <div class="lg:col-span-3 group bg-white rounded-3xl p-10 shadow-2xl transition-all duration-700 ease-out hover:shadow-amber-500/30 hover:scale-[1.02] border border-gray-100 hover:border-amber-600/30">
+                <div class="flex items-start gap-6 mb-6">
+                    <div class="p-4 rounded-xl bg-amber-600/10 text-amber-700 text-3xl group-hover:bg-amber-600 group-hover:text-white transition duration-500 shadow-md flex-shrink-0 transform group-hover:-rotate-3">
+                        🛡️
+                    </div>
+                    <h4 class="font-sans font-semibold text-2xl text-gray-900 mt-1 leading-snug">
+                        Special Courts & Tribunals
+                    </h4>
+                </div>
+                <p class="text-lg text-gray-600 leading-relaxed pl-16 border-l-2 border-amber-600/30 italic">
+                    Strong defense and appearances before specialized judicial forums including **SC/ST Act Courts, Cyber Crime Courts, Consumer Forums**, and various statutory tribunals.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+ 
+    <!-- Footer -->
+<footer class="bg-slate-950 text-gray-300 py-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+            
+            <div class="space-y-4">
+                <h2 class="text-white text-xl font-bold tracking-tight uppercase">Advocate Rohit Khinchi<span class="text-blue-500">.</span></h2>
+                <p class="text-sm leading-relaxed">
+                    Providing world-class legal excellence and strategic advocacy. We protect your interests with integrity and precision.
+                </p>
+                <div class="flex space-x-4 pt-2">
+                    <a href="linkedin.com/in/advocate-rohit-khinchi-459395242" class="hover:text-white transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Practice Areas</h3>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Corporate Law</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Intellectual Property</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Civil Litigation</a></li>
+                    <li><a href="#" class="hover:text-blue-400 transition-colors">Real Estate Law</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Navigation</h3>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="/frontend/index.html" class="hover:text-blue-400 transition-colors">Home</a></li>
+                    <li><a href="/frontend/aboutus.html" class="hover:text-blue-400 transition-colors">About Us</a></li>
+                    <li><a href="/frontend/service.html" class="hover:text-blue-400 transition-colors">Services</a></li>
+                    <li><a href="/frontend/mediaNews.html" class="hover:text-blue-400 transition-colors">Media & Newsletter</a></li>
+                    <li><a href="/frontend/contact.html" class="hover:text-blue-400 transition-colors">Contact Us</a></li>
+                    <li><a href="/frontend/awardAchivement.html" class="hover:text-blue-400 transition-colors">Awards & Achievements</a></li>
+
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Office</h3>
+                <ul class="space-y-4 text-sm">
+                    <li class="flex items-start">
+                        <span class="mr-3 text-blue-500 underline"><i class="fas fa-map-marker-alt"></i></span>
+                         A-151, near Kardhani Police Station,<br>Kardhani Govindpura, Govindpura, Jhotwara,<br>Jaipur, Rajasthan 302044
+                    </li>
+                    <li class="flex items-center">
+                        <span class="mr-3 text-blue-500"><i class="fas fa-phone-alt"></i></span>
+                        +91 88244 50020
+                    </li>
+                    <li class="flex items-center">
+                        <span class="mr-3 text-blue-500"><i class="fas fa-envelope"></i></span>
+                        advocate.rohit3087@gmail.com
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-xs text-gray-500">
+                &copy; 2025 ADVMARC Law Firm. All rights reserved.
+            </p>
+            <div class="flex space-x-6 text-xs text-gray-500">
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                <a href="#" class="hover:text-white transition-colors">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<script>
+
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    //  hero section Image Slider with Ken Burns Effect
+document.addEventListener('DOMContentLoaded', () => {
+        const slides = document.querySelectorAll('.slide-container');
+        let current = 0;
+        const totalSlides = slides.length;
+
+        // Preload images for smoother transition
+        slides.forEach(slide => {
+            const img = slide.querySelector('img');
+            if (img) {
+                const newImg = new Image();
+                newImg.src = img.src;
+            }
+        });
+
+        // Function to change slide
+        const changeSlide = () => {
+            // Remove active from current
+            slides[current].classList.remove('active');
+            
+            // Move to next
+            current = (current + 1) % totalSlides;
+            
+            // Add active to next
+            slides[current].classList.add('active');
+        };
+
+        // Initial setup: Ensure only first is active, others not
+        slides.forEach((slide, index) => {
+            if (index !== 0) {
+                slide.classList.remove('active');
+            }
+        });
+
+        // Start cycling
+        setInterval(changeSlide, 6000); // Increased to 6s to match Ken Burns transition duration
+    });
+    //hero section end
+
+const counters = document.querySelectorAll('.count');
+
+const counterObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+
+    const counter = entry.target;
+    const target = +counter.dataset.target;
+    let current = 0;
+    const step = target / 80;
+
+    const update = () => {
+      current += step;
+      if (current < target) {
+        counter.textContent = Math.floor(current) + (target > 100 ? '+' : '%');
+        requestAnimationFrame(update);
+      } else {
+        counter.textContent = target + (target > 100 ? '+' : '%');
+      }
+    };
+
+    update();
+    counterObserver.unobserve(counter);
+  });
+}, { threshold: 0.6 });
+
+counters.forEach(counter => counterObserver.observe(counter));
+
+
+// Case Highlights Slider section 
+const slider = document.getElementById('caseSlider');
+const slides = slider.children;
+let index = 0;
+
+function slideNext() {
+  const slideWidth = slides[0].offsetWidth + 24; // 24 = gap-6
+  index++;
+
+  if (index >= slides.length) {
+    index = 0;
+  }
+
+  slider.style.transform = `translateX(-${index * slideWidth}px)`;
+}
+
+// Auto slide
+setInterval(slideNext, 4000);
+
+// Navigation buttons
+const nextBtn = document.getElementById('caseNext');
+const prevBtn = document.getElementById('casePrev');
+
+nextBtn?.addEventListener('click', () => {
+  slideNext();
+});
+
+prevBtn?.addEventListener('click', () => {
+  const slideWidth = slides[0].offsetWidth + 24;
+  index--;
+
+  if (index < 0) {
+    index = slides.length - 1;
+  }
+
+  slider.style.transform = `translateX(-${index * slideWidth}px)`;
+});
+
+
+
+const reveals = document.querySelectorAll('.reveal');
+
+const revealObserver = new IntersectionObserver(
+  entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('active');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.2 }
+);
+
+reveals.forEach(el => revealObserver.observe(el));
+
+const line = document.querySelector('.timeline-line');
+
+const lineObserver = new IntersectionObserver(
+  entries => {
+    if (entries[0].isIntersecting) {
+      line.classList.add('draw');
+      lineObserver.unobserve(entries[0].target);
+    }
+  },
+  { threshold: 0.3 }
+);
+
+lineObserver.observe(line);
+
+// tailwind.config.js
+module.exports = {
+  theme: {
+    extend: {
+      colors: {
+        'accent-gold': '#F3B923', // Your specified color
+      },
+    },
+  },
+  // ... rest of the config
+}
+
+</script>
+</body>
+</html>
